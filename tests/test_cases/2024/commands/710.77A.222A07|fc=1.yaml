@@ -7,8 +7,8 @@ test_cases:
     TIGUAN_BAT_V_2A07: 12.192
   response: 77A05622A072000
 - expected_values:
-    TIGUAN_BAT_V_2A07: 12.699
-  response: 77A05622A0721FB
+    TIGUAN_BAT_V_2A07: 13.212
+  response: 77A05622A0723FC
 - expected_values:
     TIGUAN_BAT_V_2A07: 14.764
   response: 77A05622A072A0C
