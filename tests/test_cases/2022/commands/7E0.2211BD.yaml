@@ -1,5 +1,5 @@
 command_id: 7E0.2211BD
 test_cases:
 - expected_values:
-    TIGUAN_PQ35_OIL_LVL_CRIT: 15.212
+    TIGUAN_EOT_ECM: 107.2
   response: 7E8056211BD0EDB
