@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22028D
+test_cases:
+- expected_values:
+    TIGUAN_MQB_TCM_ECU_T: 49
+  response: 7E90562028D3100

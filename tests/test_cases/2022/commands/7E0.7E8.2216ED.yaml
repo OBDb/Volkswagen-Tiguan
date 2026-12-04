@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2216ED
+test_cases:
+- expected_values:
+    TIGUAN_CHG_P_REGULATOR_HI: 129.4
+  response: 7E8056216ED0287

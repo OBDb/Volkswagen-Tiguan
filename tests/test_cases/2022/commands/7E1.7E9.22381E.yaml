@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22381E
+test_cases:
+- expected_values:
+    TIGUAN_MQB_TCM_EOP_ACTUAL_I: 601
+  response: 7E90562381E7A17

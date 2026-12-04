@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22171D
+test_cases:
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_2: 0
+  response: 7E80562171D0000

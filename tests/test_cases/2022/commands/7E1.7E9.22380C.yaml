@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22380C
+test_cases:
+- expected_values:
+    TIGUAN_MQB_INPUT_SHAFT_1: 1100
+  response: 7E90562380C4C04

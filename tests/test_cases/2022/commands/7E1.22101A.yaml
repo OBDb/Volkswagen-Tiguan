@@ -1,0 +1,5 @@
+command_id: 7E1.22101A
+test_cases:
+- expected_values:
+    TIGUAN_PQ35_ODO_3: 64258
+  response: 7E90762101A02FB0000

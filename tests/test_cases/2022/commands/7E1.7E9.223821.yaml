@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.223821
+test_cases:
+- expected_values:
+    TIGUAN_MQB_TCM_TRANSMISSION_PART_1_P_ACTUAL: 49.03
+  response: '7E9056238212713'

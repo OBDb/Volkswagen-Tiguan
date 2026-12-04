@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22293B
+test_cases:
+- expected_values:
+    TIGUAN_FUEL_HIGH_P_SPEC: 865.1
+  response: 7E80562293B21CB

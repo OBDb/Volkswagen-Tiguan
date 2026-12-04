@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22100A
+test_cases:
+- expected_values:
+    TIGUAN_MQB_DQ250_VEHICLE_SPD_FROM_TRANSMISSION: 50.2
+  response: 7E90562100AF601

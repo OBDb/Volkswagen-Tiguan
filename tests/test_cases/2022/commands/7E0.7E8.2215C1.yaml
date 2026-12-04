@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215C1
+test_cases:
+- expected_values:
+    TIGUAN_IAT_BEFORE_THROTTLE: 20.25
+  response: 7E8046215C15B
+- expected_values:
+    TIGUAN_IAT_BEFORE_THROTTLE: 21
+  response: 7E8046215C15C

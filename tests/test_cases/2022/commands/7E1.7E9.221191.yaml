@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221191
+test_cases:
+- expected_values:
+    TIGUAN_MQB_DQ200_P_SUPPLY_ACTUAL_P: 47.54
+  response: '7E9056211919212'
