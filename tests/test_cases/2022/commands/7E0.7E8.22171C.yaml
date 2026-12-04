@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     TIGUAN_BASIC_CORR_FACTOR_4: 0
   response: 7E80562171C0000
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_4: 0.99049
+  response: 7E80562171C1FB3
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_4: 0.99183
+  response: 7E80562171C1FBE
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_4: 0.99415
+  response: 7E80562171C1FD1
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_4: 0.99464
+  response: 7E80562171C1FD5
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_4: 0.99623
+  response: 7E80562171C1FE2
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_4: 0.99672
+  response: 7E80562171C1FE6
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_4: 0.99684
+  response: 7E80562171C1FE7
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_4: 0.99879
+  response: 7E80562171C1FF7

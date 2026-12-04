@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TIGUAN_IAT_BEFORE_THROTTLE: 21
   response: 7E8046215C15C
+- expected_values:
+    TIGUAN_IAT_BEFORE_THROTTLE: 46.5
+  response: 7E8046215C17E

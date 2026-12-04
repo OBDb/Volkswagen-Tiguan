@@ -1,5 +1,11 @@
 command_id: 7E1.7E9.221092
 test_cases:
 - expected_values:
+    TIGUAN_PQ35_GANGSTELLER_B_ADAPT_NEUTRALPOS: 0.04
+  response: '7E9056210920400'
+- expected_values:
     TIGUAN_PQ35_GANGSTELLER_B_ADAPT_NEUTRALPOS: -0.06
   response: 7E905621092FAFF
+- expected_values:
+    TIGUAN_PQ35_GANGSTELLER_B_ADAPT_NEUTRALPOS: -0.02
+  response: 7E905621092FEFF

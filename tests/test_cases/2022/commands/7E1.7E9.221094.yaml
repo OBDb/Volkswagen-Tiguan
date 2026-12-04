@@ -1,5 +1,11 @@
 command_id: 7E1.7E9.221094
 test_cases:
 - expected_values:
+    TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G4: 7.17
+  response: 7E905621094CD02
+- expected_values:
+    TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G4: 7.2
+  response: 7E905621094D002
+- expected_values:
     TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G4: 7.21
   response: 7E905621094D102

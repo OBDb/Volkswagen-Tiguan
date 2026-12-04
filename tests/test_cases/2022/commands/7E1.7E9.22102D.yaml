@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.22102D
 test_cases:
 - expected_values:
+    TIGUAN_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 2878
+  response: 7E90562102D3E0B
+- expected_values:
+    TIGUAN_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 2626
+  response: 7E90562102D420A
+- expected_values:
     TIGUAN_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 2715
   response: 7E90562102D9B0A
+- expected_values:
+    TIGUAN_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 2742
+  response: 7E90562102DB60A

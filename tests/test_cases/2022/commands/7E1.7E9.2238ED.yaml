@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.2238ED
 test_cases:
 - expected_values:
+    TIGUAN_PQ35_CLUTCH_2_CMD_P: 0
+  response: 7E9056238ED0000
+- expected_values:
+    TIGUAN_PQ35_CLUTCH_2_CMD_P: 10.91
+  response: 7E9056238ED4304
+- expected_values:
     TIGUAN_PQ35_CLUTCH_2_CMD_P: 8.69
   response: 7E9056238ED6503
+- expected_values:
+    TIGUAN_PQ35_CLUTCH_2_CMD_P: 9.21
+  response: 7E9056238ED9903

@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     TIGUAN_ODO_MILEAGE_HR: 64258.064
   response: 77E076222B803D48010
+- expected_values:
+    TIGUAN_ODO_MILEAGE_HR: 64299.344
+  response: 77E076222B803D52150
+- expected_values:
+    TIGUAN_ODO_MILEAGE_HR: 64303.802
+  response: 77E076222B803D532BA
+- expected_values:
+    TIGUAN_ODO_MILEAGE_HR: 64305.172
+  response: 77E076222B803D53814
+- expected_values:
+    TIGUAN_ODO_MILEAGE_HR: 64318.133
+  response: 77E076222B803D56AB5

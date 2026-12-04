@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.22107B
 test_cases:
 - expected_values:
+    TIGUAN_ANALYSIS_CLU_2_T_1: 205.96
+  response: 7E90762107B3A283101
+- expected_values:
+    TIGUAN_ANALYSIS_CLU_2_T_1: 750.14
+  response: 7E90762107B83923101
+- expected_values:
+    TIGUAN_ANALYSIS_CLU_2_T_1: 264.06
+  response: 7E90762107B93333101
+- expected_values:
     TIGUAN_ANALYSIS_CLU_2_T_1: 184.02
   response: 7E90762107BF1233101

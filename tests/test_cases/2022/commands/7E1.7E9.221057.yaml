@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.221057
 test_cases:
 - expected_values:
+    TIGUAN_PQ35_CLUTCH_1_ADAPT_BASIC_CHAR_POINT_0_POS: 6.08
+  response: '7E9056210576002'
+- expected_values:
     TIGUAN_PQ35_CLUTCH_1_ADAPT_BASIC_CHAR_POINT_0_POS: 6.13
   response: '7E9056210576502'

@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     TIGUAN_ENG_SPEC_TQ_DURING: 6245
   response: '7E9056221101865'
+- expected_values:
+    TIGUAN_ENG_SPEC_TQ_DURING: 41050
+  response: 7E905622110A05A
+- expected_values:
+    TIGUAN_ENG_SPEC_TQ_DURING: 47190
+  response: 7E905622110B856
+- expected_values:
+    TIGUAN_ENG_SPEC_TQ_DURING: 55375
+  response: 7E905622110D84F

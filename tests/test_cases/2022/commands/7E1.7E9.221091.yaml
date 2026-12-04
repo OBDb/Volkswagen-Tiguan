@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_G2: -2.52
   response: 7E90562109104FF
+- expected_values:
+    TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_G2: -2.5
+  response: 7E90562109106FF
+- expected_values:
+    TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_G2: -2.46
+  response: 7E9056210910AFF

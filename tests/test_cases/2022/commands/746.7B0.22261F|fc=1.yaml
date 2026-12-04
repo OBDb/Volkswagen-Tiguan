@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_RECIRC_FLAP_TRG: 94
   response: 7B00562261F005E
+- expected_values:
+    TIGUAN_MQB_RECIRC_FLAP_TRG: 146
+  response: 7B00562261F0092

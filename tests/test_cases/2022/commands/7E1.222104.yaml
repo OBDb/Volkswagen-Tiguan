@@ -1,5 +1,14 @@
 command_id: 7E1.222104
 test_cases:
 - expected_values:
+    TIGUAN_MQB_TCM_ATF_T_VAR_2_DSG_S_TRONIC: 37
+  response: '7E9056221042500'
+- expected_values:
     TIGUAN_MQB_TCM_ATF_T_VAR_2_DSG_S_TRONIC: 42
   response: 7E9056221042A00
+- expected_values:
+    TIGUAN_MQB_TCM_ATF_T_VAR_2_DSG_S_TRONIC: 75
+  response: 7E9056221044B00
+- expected_values:
+    TIGUAN_MQB_TCM_ATF_T_VAR_2_DSG_S_TRONIC: 77
+  response: 7E9056221044D00

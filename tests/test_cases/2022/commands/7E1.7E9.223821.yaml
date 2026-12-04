@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_TCM_TRANSMISSION_PART_1_P_ACTUAL: 49.03
   response: '7E9056238212713'
+- expected_values:
+    TIGUAN_MQB_TCM_TRANSMISSION_PART_1_P_ACTUAL: 1.5
+  response: '7E9056238219600'

@@ -1,5 +1,32 @@
 command_id: 7E0.7E8.2216EE
 test_cases:
 - expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 17.0163
+  response: 7E8056216EE0572
+- expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 17.80975
+  response: 7E8056216EE05B3
+- expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 18.00506
+  response: 7E8056216EE05C3
+- expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 18.0905
+  response: 7E8056216EE05CA
+- expected_values:
     TIGUAN_BOOST_P_ACTUATOR_CMD: 18.39568
   response: 7E8056216EE05E3
+- expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 18.77409
+  response: 7E8056216EE0602
+- expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 18.83512
+  response: 7E8056216EE0607
+- expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 19.3356
+  response: 7E8056216EE0630
+- expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 21.36193
+  response: 7E8056216EE06D6
+- expected_values:
+    TIGUAN_BOOST_P_ACTUATOR_CMD: 57.00584
+  response: 7E8056216EE123E

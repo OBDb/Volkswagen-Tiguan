@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.222139
 test_cases:
 - expected_values:
+    TIGUAN_GPF_WATER_MASS: 0
+  response: '7E8056221390000'
+- expected_values:
+    TIGUAN_GPF_WATER_MASS: 58.8
+  response: '7E8056221390126'
+- expected_values:
     TIGUAN_GPF_WATER_MASS: 71.8
   response: '7E8056221390167'

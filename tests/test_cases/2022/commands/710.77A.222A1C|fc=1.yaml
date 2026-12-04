@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     TIGUAN_GEN_CURRENT: 44
   response: 77A05622A1C015E
+- expected_values:
+    TIGUAN_GEN_CURRENT: 50
+  response: 77A05622A1C019A
+- expected_values:
+    TIGUAN_GEN_CURRENT: 52
+  response: 77A05622A1C01AE
+- expected_values:
+    TIGUAN_GEN_CURRENT: 80
+  response: 77A05622A1C02C6

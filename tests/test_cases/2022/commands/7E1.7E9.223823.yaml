@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_TCM_TRANSMISSION_PART_2_P_CMD: 80
   response: 7E905623823401F
+- expected_values:
+    TIGUAN_MQB_TCM_TRANSMISSION_PART_2_P_CMD: 42
+  response: '7E9056238236810'

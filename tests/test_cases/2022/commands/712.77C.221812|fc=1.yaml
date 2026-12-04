@@ -1,5 +1,17 @@
 command_id: 712.77C.221812|fc=1
 test_cases:
 - expected_values:
+    TIGUAN_MQB_SWA: 747.935
+  response: 77C05621812175F
+- expected_values:
+    TIGUAN_MQB_SWA: 748.56
+  response: 77C056218121764
+- expected_values:
+    TIGUAN_MQB_SWA: 748.81
+  response: 77C056218121766
+- expected_values:
     TIGUAN_MQB_SWA: 773.06
   response: 77C056218121828
+- expected_values:
+    TIGUAN_MQB_SWA: 1223.06
+  response: 77C056218122638

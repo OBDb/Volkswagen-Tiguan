@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     TIGUAN_ANALYSIS_CLU_2_T_0: 774.94
   response: 7E90762107A5B97280E
+- expected_values:
+    TIGUAN_ANALYSIS_CLU_2_T_0: 1084.1
+  response: 7E90762107ABDD3290E
+- expected_values:
+    TIGUAN_ANALYSIS_CLU_2_T_0: 664.68
+  response: 7E90762107AD2812A0E
+- expected_values:
+    TIGUAN_ANALYSIS_CLU_2_T_0: 1228.18
+  response: 7E90762107AE1EF290E

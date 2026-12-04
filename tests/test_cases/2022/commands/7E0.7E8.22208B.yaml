@@ -1,5 +1,32 @@
 command_id: 7E0.7E8.22208B
 test_cases:
 - expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 635
+  response: 7E80562208B027B
+- expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 639
+  response: 7E80562208B027F
+- expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 640
+  response: 7E80562208B0280
+- expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 648
+  response: 7E80562208B0288
+- expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 649
+  response: 7E80562208B0289
+- expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 651
+  response: 7E80562208B028B
+- expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 653
+  response: 7E80562208B028D
+- expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 658
+  response: 7E80562208B0292
+- expected_values:
+    TIGUAN_GPF_SOOT_MASS_CALC: 659
+  response: 7E80562208B0293
+- expected_values:
     TIGUAN_GPF_SOOT_MASS_CALC: 661
   response: 7E80562208B0295

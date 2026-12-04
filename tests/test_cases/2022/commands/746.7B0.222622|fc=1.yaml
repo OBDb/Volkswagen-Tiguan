@@ -1,5 +1,17 @@
 command_id: 746.7B0.222622|fc=1
 test_cases:
 - expected_values:
+    TIGUAN_CLIMATE_FR_L_T_FLP_ACT_VALUE: 61
+  response: 7B00662262200997A
+- expected_values:
+    TIGUAN_CLIMATE_FR_L_T_FLP_ACT_VALUE: 63
+  response: 7B006622622009D7E
+- expected_values:
+    TIGUAN_CLIMATE_FR_L_T_FLP_ACT_VALUE: 63.5
+  response: 7B006622622009E7F
+- expected_values:
     TIGUAN_CLIMATE_FR_L_T_FLP_ACT_VALUE: 88
   response: 7B00662262200D0B0
+- expected_values:
+    TIGUAN_CLIMATE_FR_L_T_FLP_ACT_VALUE: 100
+  response: 7B00662262200EAC8

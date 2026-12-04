@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.22100F
 test_cases:
 - expected_values:
+    TIGUAN_MQB_TCM_ENGINE_TORQUE_LOSS: 207
+  response: 7E90562100F2C10
+- expected_values:
     TIGUAN_MQB_TCM_ENGINE_TORQUE_LOSS: 314
   response: 7E90562100F8818
+- expected_values:
+    TIGUAN_MQB_TCM_ENGINE_TORQUE_LOSS: 138
+  response: 7E90562100FC80A
+- expected_values:
+    TIGUAN_MQB_TCM_ENGINE_TORQUE_LOSS: 179
+  response: 7E90562100FFC0D

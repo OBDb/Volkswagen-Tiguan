@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G6: 6.98
   response: 7E9056210ACBA02
+- expected_values:
+    TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G6: 7
+  response: 7E9056210ACBC02
+- expected_values:
+    TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G6: 7.13
+  response: 7E9056210ACC902

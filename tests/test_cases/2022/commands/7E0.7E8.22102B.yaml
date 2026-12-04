@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22102B
 test_cases:
 - expected_values:
-    TIGUAN_ACCEL_PEDAL_SENS_2_V: 362.4
-  response: 7E80562102B0714
+    TIGUAN_ACCEL_PEDAL_SENS_2_V: 368.6
+  response: 7E80562102B0733
 - expected_values:
     TIGUAN_ACCEL_PEDAL_SENS_2_V: 507.8
   response: 7E80562102B09EB
