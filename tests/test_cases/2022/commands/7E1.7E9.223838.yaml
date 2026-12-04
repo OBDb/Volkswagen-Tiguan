@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.223838
+test_cases:
+- expected_values:
+    TIGUAN_MQB_DQ250_SPECIFIED_TORQUE_CLUTCH_2: 76.45
+  response: 7E905623838F905

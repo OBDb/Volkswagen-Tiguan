@@ -1,0 +1,5 @@
+command_id: 712.77C.221812|fc=1
+test_cases:
+- expected_values:
+    TIGUAN_MQB_SWA: 773.06
+  response: 77C056218121828

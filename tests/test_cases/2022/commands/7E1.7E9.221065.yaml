@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221065
+test_cases:
+- expected_values:
+    TIGUAN_CLU_1_T_TIME_RANGE_0: 539.56
+  response: 7E90762106562698C0D

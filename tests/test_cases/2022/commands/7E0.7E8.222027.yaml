@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222027
+test_cases:
+- expected_values:
+    TIGUAN_FUEL_HIGH_P_ACT: 1221.5
+  response: 7E8056220272FB7
+- expected_values:
+    TIGUAN_FUEL_HIGH_P_ACT: 1225.9
+  response: 7E8056220272FE3
+- expected_values:
+    TIGUAN_FUEL_HIGH_P_ACT: 1236.8
+  response: '7E8056220273050'

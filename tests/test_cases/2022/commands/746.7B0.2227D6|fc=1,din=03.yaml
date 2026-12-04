@@ -1,0 +1,5 @@
+command_id: 746.7B0.2227D6|fc=1,din=03
+test_cases:
+- expected_values:
+    TIGUAN_PQ35_AC_COMP_PWR: 0
+  response: 7B0066227D600AF00

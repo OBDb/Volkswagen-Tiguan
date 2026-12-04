@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22102B
+test_cases:
+- expected_values:
+    TIGUAN_PQ35_CLUTCH_1_T: 45
+  response: 7E90562102B2D00

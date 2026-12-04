@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22100C
+test_cases:
+- expected_values:
+    TIGUAN_MQB_TCM_ENGINE_TORQUE: 327
+  response: 7E90562100C8C19

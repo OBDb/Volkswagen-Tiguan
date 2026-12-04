@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221282
+test_cases:
+- expected_values:
+    TIGUAN_EXHAUST_GAS_T_BEFORE_CATALYST: 55.93
+  response: 7E80562128230CD
+- expected_values:
+    TIGUAN_EXHAUST_GAS_T_BEFORE_CATALYST: 56.77
+  response: 7E80562128230F7
+- expected_values:
+    TIGUAN_EXHAUST_GAS_T_BEFORE_CATALYST: 58.49
+  response: 7E805621282314D

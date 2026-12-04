@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22148D
+test_cases:
+- expected_values:
+    TIGUAN_CTR_MIS_DC_MMV_CYL_0: 0
+  response: 7E80562148D0000
