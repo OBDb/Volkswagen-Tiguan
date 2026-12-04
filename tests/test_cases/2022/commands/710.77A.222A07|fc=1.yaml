@@ -1,5 +1,17 @@
 command_id: 710.77A.222A07|fc=1
 test_cases:
 - expected_values:
+    TIGUAN_BAT_V_2A07: 14.897
+  response: 77A05622A072A91
+- expected_values:
+    TIGUAN_BAT_V_2A07: 14.941
+  response: 77A05622A072ABD
+- expected_values:
+    TIGUAN_BAT_V_2A07: 14.96
+  response: 77A05622A072AD0
+- expected_values:
     TIGUAN_BAT_V_2A07: 14.972
   response: 77A05622A072ADC
+- expected_values:
+    TIGUAN_BAT_V_2A07: 14.973
+  response: 77A05622A072ADD

@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_OUTSIDE_T_SYSTEM: 58.5
   response: 7B00462260A75
+- expected_values:
+    TIGUAN_OUTSIDE_T_SYSTEM: 59
+  response: 7B00462260A76
+- expected_values:
+    TIGUAN_OUTSIDE_T_SYSTEM: 60
+  response: 7B00462260A78

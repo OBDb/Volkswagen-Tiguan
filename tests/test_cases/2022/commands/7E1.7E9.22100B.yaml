@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.22100B
 test_cases:
 - expected_values:
+    TIGUAN_MQB_TCM_DRIVER_DEMAND_TORQUE: 1446.3
+  response: 7E90562100B70FE
+- expected_values:
+    TIGUAN_MQB_TCM_DRIVER_DEMAND_TORQUE: 1588
+  response: 7E90562100B7C10
+- expected_values:
     TIGUAN_MQB_TCM_DRIVER_DEMAND_TORQUE: -1267.25
   response: 7E90562100B9CFF
+- expected_values:
+    TIGUAN_MQB_TCM_DRIVER_DEMAND_TORQUE: -460.55
+  response: 7E90562100BDC05

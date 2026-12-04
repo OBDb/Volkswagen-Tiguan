@@ -1,5 +1,17 @@
 command_id: 746.7B0.222605|fc=1
 test_cases:
 - expected_values:
+    TIGUAN_CLIMATE_REFRIG_P: 5
+  response: 7B00462260519
+- expected_values:
+    TIGUAN_CLIMATE_REFRIG_P: 5.2
+  response: 7B0046226051A
+- expected_values:
+    TIGUAN_CLIMATE_REFRIG_P: 5.8
+  response: 7B0046226051D
+- expected_values:
+    TIGUAN_CLIMATE_REFRIG_P: 7.2
+  response: 7B00462260524
+- expected_values:
     TIGUAN_CLIMATE_REFRIG_P: 7.4
   response: 7B00462260525

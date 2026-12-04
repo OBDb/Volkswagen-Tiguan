@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     TIGUAN_GPF_DIST_SINCE_REGEN: 8247.247
   response: 7E80762208D007DD7CF
+- expected_values:
+    TIGUAN_GPF_DIST_SINCE_REGEN: 8272.756
+  response: 7E80762208D007E3B74
+- expected_values:
+    TIGUAN_GPF_DIST_SINCE_REGEN: 8275.939
+  response: 7E80762208D007E47E3
+- expected_values:
+    TIGUAN_GPF_DIST_SINCE_REGEN: 8276.901
+  response: 7E80762208D007E4BA5
+- expected_values:
+    TIGUAN_GPF_DIST_SINCE_REGEN: 8288.003
+  response: 7E80762208D007E7703

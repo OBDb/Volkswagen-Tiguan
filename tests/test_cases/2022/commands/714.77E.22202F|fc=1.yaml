@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     TIGUAN_PQ35_OIL_T: 19
   response: 77E0462202F4D
+- expected_values:
+    TIGUAN_PQ35_OIL_T: 24
+  response: 77E0462202F52
+- expected_values:
+    TIGUAN_PQ35_OIL_T: 88
+  response: 77E0462202F92
+- expected_values:
+    TIGUAN_PQ35_OIL_T: 89
+  response: 77E0462202F93

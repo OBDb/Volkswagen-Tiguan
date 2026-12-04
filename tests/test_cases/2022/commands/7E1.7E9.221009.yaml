@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.221009
 test_cases:
 - expected_values:
+    TIGUAN_MQB_DQ250_SPD_OUTPUT: 0
+  response: '7E9056210090000'
+- expected_values:
+    TIGUAN_MQB_DQ250_SPD_OUTPUT: 835
+  response: '7E9056210094303'
+- expected_values:
     TIGUAN_MQB_DQ250_SPD_OUTPUT: 364
   response: 7E9056210096C01
+- expected_values:
+    TIGUAN_MQB_DQ250_SPD_OUTPUT: 746
+  response: 7E905621009EA02

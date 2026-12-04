@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_DASH_AMBIENT_AIR_T: 8.5
   response: '77E0462101475'
+- expected_values:
+    TIGUAN_DASH_AMBIENT_AIR_T: 9
+  response: '77E0462101476'
+- expected_values:
+    TIGUAN_DASH_AMBIENT_AIR_T: 10.5
+  response: '77E0462101479'

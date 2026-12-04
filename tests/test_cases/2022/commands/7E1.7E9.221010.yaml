@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_TCM_CONVERTER_LOSS_TORQUE: 0
   response: '7E9056210100000'
+- expected_values:
+    TIGUAN_MQB_TCM_CONVERTER_LOSS_TORQUE: 38.4
+  response: '7E9056210100300'

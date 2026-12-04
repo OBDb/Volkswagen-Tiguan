@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     TIGUAN_PQ35_ODO_3: 64258
   response: 7E90762101A02FB0000
+- expected_values:
+    TIGUAN_PQ35_ODO_3: 64301
+  response: 7E90762101A2DFB0000
+- expected_values:
+    TIGUAN_PQ35_ODO_3: 64304
+  response: 7E90762101A30FB0000
+- expected_values:
+    TIGUAN_PQ35_ODO_3: 64319
+  response: 7E90762101A3FFB0000

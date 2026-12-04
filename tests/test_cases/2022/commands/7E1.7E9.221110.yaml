@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.221110
 test_cases:
 - expected_values:
+    TIGUAN_PQ35_WORKING_HOURS: 1431.87939
+  response: 7E90762111033C65C0F
+- expected_values:
+    TIGUAN_PQ35_WORKING_HOURS: 1431.47897
+  response: 7E907621110A6AC5B0F
+- expected_values:
+    TIGUAN_PQ35_WORKING_HOURS: 1431.5331
+  response: 7E907621110B6D25B0F
+- expected_values:
     TIGUAN_PQ35_WORKING_HOURS: 1431.01981
   response: 7E907621110CD695A0F

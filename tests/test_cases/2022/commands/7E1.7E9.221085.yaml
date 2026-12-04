@@ -1,5 +1,11 @@
 command_id: 7E1.7E9.221085
 test_cases:
 - expected_values:
+    TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_G3: -2.24
+  response: 7E90562108520FF
+- expected_values:
+    TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_G3: -2.19
+  response: 7E90562108525FF
+- expected_values:
     TIGUAN_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_G3: -2.18
   response: 7E90562108526FF

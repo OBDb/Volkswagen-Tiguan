@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_OUTPUT_SHAFT_2: 0
   response: 7E90562380F0000
+- expected_values:
+    TIGUAN_MQB_OUTPUT_SHAFT_2: 16899
+  response: 7E90562380F4203
+- expected_values:
+    TIGUAN_MQB_OUTPUT_SHAFT_2: -1790
+  response: 7E90562380FF902

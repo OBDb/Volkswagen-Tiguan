@@ -1,5 +1,29 @@
 command_id: 7E0.7E8.2216EC
 test_cases:
 - expected_values:
+    TIGUAN_CHG_P_REGULATOR_LO: 3137.4
+  response: 7E8056216EC3D47
+- expected_values:
+    TIGUAN_CHG_P_REGULATOR_LO: 3165
+  response: 7E8056216EC3DD1
+- expected_values:
+    TIGUAN_CHG_P_REGULATOR_LO: 3200
+  response: 7E8056216EC3E80
+- expected_values:
+    TIGUAN_CHG_P_REGULATOR_LO: 3215.8
+  response: 7E8056216EC3ECF
+- expected_values:
+    TIGUAN_CHG_P_REGULATOR_LO: 3217.8
+  response: 7E8056216EC3ED9
+- expected_values:
     TIGUAN_CHG_P_REGULATOR_LO: 3229.4
   response: 7E8056216EC3F13
+- expected_values:
+    TIGUAN_CHG_P_REGULATOR_LO: 3238.8
+  response: 7E8056216EC3F42
+- expected_values:
+    TIGUAN_CHG_P_REGULATOR_LO: 3241.4
+  response: 7E8056216EC3F4F
+- expected_values:
+    TIGUAN_CHG_P_REGULATOR_LO: 3272.2
+  response: 7E8056216EC3FE9

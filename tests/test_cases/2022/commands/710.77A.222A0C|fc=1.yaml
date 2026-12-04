@@ -1,5 +1,11 @@
 command_id: 710.77A.222A0C|fc=1
 test_cases:
 - expected_values:
+    TIGUAN_BAT_SOC: 92
+  response: 77A04622A0C5C
+- expected_values:
     TIGUAN_BAT_SOC: 94
   response: 77A04622A0C5E
+- expected_values:
+    TIGUAN_BAT_SOC: 98
+  response: 77A04622A0C62

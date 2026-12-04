@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.22380C
 test_cases:
 - expected_values:
+    TIGUAN_MQB_INPUT_SHAFT_1: 0
+  response: 7E90562380C0000
+- expected_values:
+    TIGUAN_MQB_INPUT_SHAFT_1: 2104
+  response: 7E90562380C3808
+- expected_values:
     TIGUAN_MQB_INPUT_SHAFT_1: 1100
   response: 7E90562380C4C04
+- expected_values:
+    TIGUAN_MQB_INPUT_SHAFT_1: 2491
+  response: 7E90562380CBB09

@@ -1,5 +1,29 @@
 command_id: 7E0.7E8.22171A
 test_cases:
 - expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_1: 0.99684
+  response: 7E80562171A1FE7
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_1: 0.99782
+  response: 7E80562171A1FEF
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_1: 0.99806
+  response: 7E80562171A1FF1
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_1: 0.99867
+  response: 7E80562171A1FF6
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_1: 0.99879
+  response: 7E80562171A1FF7
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_1: 0.99965
+  response: 7E80562171A1FFE
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_1: 0.99977
+  response: 7E80562171A1FFF
+- expected_values:
     TIGUAN_BASIC_CORR_FACTOR_1: 1.00001
   response: 7E80562171A2001
+- expected_values:
+    TIGUAN_BASIC_CORR_FACTOR_1: 1.00038
+  response: 7E80562171A2004

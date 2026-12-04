@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_DQ250_CLUTCH_1_VALVE_I_SPECIFIED: 0
   response: '7E9056238340000'
+- expected_values:
+    TIGUAN_MQB_DQ250_CLUTCH_1_VALVE_I_SPECIFIED: 536.4
+  response: 7E905623834F414

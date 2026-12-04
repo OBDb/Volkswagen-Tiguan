@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.22385A
 test_cases:
 - expected_values:
+    TIGUAN_MQB_DQ250_ACUTAL_POS_GEAR_POSER_B: 0
+  response: 7E90562385A29FD
+- expected_values:
     TIGUAN_MQB_DQ250_ACUTAL_POS_GEAR_POSER_B: 7.04
   response: 7E90562385AC002
+- expected_values:
+    TIGUAN_MQB_DQ250_ACUTAL_POS_GEAR_POSER_B: 7.07
+  response: 7E90562385AC302
+- expected_values:
+    TIGUAN_MQB_DQ250_ACUTAL_POS_GEAR_POSER_B: 7.21
+  response: 7E90562385AD102

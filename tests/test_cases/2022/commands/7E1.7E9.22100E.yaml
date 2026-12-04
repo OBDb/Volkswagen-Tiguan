@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.22100E
 test_cases:
 - expected_values:
+    TIGUAN_MQB_TCM_ENGINE_TORQUE_LIMITATION: 297
+  response: 7E90562100E3417
+- expected_values:
     TIGUAN_MQB_TCM_ENGINE_TORQUE_LIMITATION: 328
   response: 7E90562100EA019
+- expected_values:
+    TIGUAN_MQB_TCM_ENGINE_TORQUE_LIMITATION: 341
+  response: 7E90562100EA41A
+- expected_values:
+    TIGUAN_MQB_TCM_ENGINE_TORQUE_LIMITATION: 330
+  response: 7E90562100EC819

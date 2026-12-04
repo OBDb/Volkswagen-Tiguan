@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_TCM_TRANSMISSION_PART_1_VALVE_I_CMD: 1500
   response: 7E905623826983A
+- expected_values:
+    TIGUAN_MQB_TCM_TRANSMISSION_PART_1_VALVE_I_CMD: 356.8
+  response: 7E905623826F00D

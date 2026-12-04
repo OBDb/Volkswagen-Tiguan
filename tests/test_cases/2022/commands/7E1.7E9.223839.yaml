@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_TCM_CLUTCH_2_ACTUAL_TORQUE: -100
   response: 7E90562383930F8
+- expected_values:
+    TIGUAN_MQB_TCM_CLUTCH_2_ACTUAL_TORQUE: 71.3
+  response: '7E9056238399205'
+- expected_values:
+    TIGUAN_MQB_TCM_CLUTCH_2_ACTUAL_TORQUE: 72.75
+  response: 7E905623839AF05
+- expected_values:
+    TIGUAN_MQB_TCM_CLUTCH_2_ACTUAL_TORQUE: 12.65
+  response: 7E905623839FD00

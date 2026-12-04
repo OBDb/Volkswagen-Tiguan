@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.22102A
 test_cases:
 - expected_values:
+    TIGUAN_CLU_CENTER_CENTRAL_T: 36
+  response: 7E90562102A2400
+- expected_values:
     TIGUAN_CLU_CENTER_CENTRAL_T: 48
   response: 7E90562102A3000
+- expected_values:
+    TIGUAN_CLU_CENTER_CENTRAL_T: 80
+  response: 7E90562102A5000
+- expected_values:
+    TIGUAN_CLU_CENTER_CENTRAL_T: 94
+  response: 7E90562102A5E00
