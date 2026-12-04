@@ -1,6 +1,9 @@
 command_id: 7E1.223841
 test_cases:
 - expected_values:
+    TIGUAN_MQB_TCM_ODO: 45239
+  response: 7E9076238410006E726
+- expected_values:
     TIGUAN_MQB_TCM_ODO: 79242
   response: 7E907623841000C1764
 - expected_values:
