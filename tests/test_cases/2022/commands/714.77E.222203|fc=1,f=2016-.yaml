@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     TIGUAN_ODO_DASH: 64318
   response: 77E0662220300FB3E
+- expected_values:
+    TIGUAN_ODO_DASH: 64384
+  response: 77E0662220300FB80
+- expected_values:
+    TIGUAN_ODO_DASH: 64385
+  response: 77E0662220300FB81
+- expected_values:
+    TIGUAN_ODO_DASH: 64386
+  response: 77E0662220300FB82
