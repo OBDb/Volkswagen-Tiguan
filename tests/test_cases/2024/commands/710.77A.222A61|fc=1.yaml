@@ -1,6 +1,12 @@
 command_id: 710.77A.222A61|fc=1
 test_cases:
 - expected_values:
+    TIGUAN_MQB_BAT_TOT_CHG: 6.1
+    TIGUAN_MQB_BAT_TOT_DIS: 7.1
+  response: |-
+    77A100B622A61000000
+    77A213D00000047AAAA
+- expected_values:
     TIGUAN_MQB_BAT_TOT_CHG: 7466
     TIGUAN_MQB_BAT_TOT_DIS: 7257.6
   response: |-
