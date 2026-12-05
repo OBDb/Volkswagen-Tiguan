@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_DASH_OIL_THERMAL_WEAR: 211
   response: 77E0562224B00D3
+- expected_values:
+    TIGUAN_DASH_OIL_THERMAL_WEAR: 212
+  response: 77E0562224B00D4
