@@ -7,5 +7,5 @@ test_cases:
     FUEL_RATE: 11.25
   response: 7E804415E00E1
 - expected_values:
-    FUEL_RATE: 22.05
-  response: 7E804415E01B9
+    FUEL_RATE: 13
+  response: 7E804415E0104
