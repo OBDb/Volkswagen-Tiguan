@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     TIGUAN_MISFIRES__CYL__4: 9690
   response: 7E80562115125DA
+- expected_values:
+    TIGUAN_MISFIRES__CYL__4: 9693
+  response: 7E80562115125DD
