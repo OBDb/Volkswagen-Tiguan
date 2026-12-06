@@ -8,4 +8,7 @@ test_cases:
   response: 7E8056211BEFFF1
 - expected_values:
     TIGUAN_PQ35_OIL_T_2: null
+  response: 7E8056211BEFFF3
+- expected_values:
+    TIGUAN_PQ35_OIL_T_2: null
   response: 7E8056211BEFFF4
