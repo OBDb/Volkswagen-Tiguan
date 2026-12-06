@@ -7,8 +7,8 @@ test_cases:
     TIGUAN_EOT_ECM: 9.5
   response: 7E8056211BD0B0A
 - expected_values:
-    TIGUAN_EOT_ECM: 38.6
-  response: 7E8056211BD0C2D
+    TIGUAN_EOT_ECM: 37.3
+  response: 7E8056211BD0C20
 - expected_values:
     TIGUAN_EOT_ECM: 107.2
   response: 7E8056211BD0EDB
