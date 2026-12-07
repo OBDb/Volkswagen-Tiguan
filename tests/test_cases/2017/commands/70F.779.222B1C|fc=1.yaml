@@ -1,0 +1,5 @@
+command_id: 70F.779.222B1C|fc=1
+test_cases:
+- expected_values:
+    TIGUAN_PQ35_FR_VSS: 0
+  response: 77905622B1C0000
