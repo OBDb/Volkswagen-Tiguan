@@ -2,4 +2,7 @@ command_id: 714.77E.22224B|fc=1
 test_cases:
 - expected_values:
     TIGUAN_DASH_OIL_THERMAL_WEAR: 0
+  response: '77E 05 62 22 4B 00 00 '
+- expected_values:
+    TIGUAN_DASH_OIL_THERMAL_WEAR: 0
   response: 77E0562224B0000
