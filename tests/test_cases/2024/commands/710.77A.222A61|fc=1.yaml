@@ -7,6 +7,12 @@ test_cases:
     77A100B622A61000000
     77A213D00000047AAAA
 - expected_values:
+    TIGUAN_MQB_BAT_TOT_CHG: 65.6
+    TIGUAN_MQB_BAT_TOT_DIS: 69.2
+  response: |-
+    77A100B622A61000002
+    77A2190000002B4AAAA
+- expected_values:
     TIGUAN_MQB_BAT_TOT_CHG: 7466
     TIGUAN_MQB_BAT_TOT_DIS: 7257.6
   response: |-
@@ -30,12 +36,6 @@ test_cases:
   response: |-
     77A100B622A61000133
     77A211F00012A6FAAAA
-- expected_values:
-    TIGUAN_MQB_BAT_TOT_CHG: 7870.4
-    TIGUAN_MQB_BAT_TOT_DIS: 7644.8
-  response: |-
-    77A100B622A61000133
-    77A217000012AA0AAAA
 - expected_values:
     TIGUAN_MQB_BAT_TOT_CHG: 7920.7
     TIGUAN_MQB_BAT_TOT_DIS: 7704.5
