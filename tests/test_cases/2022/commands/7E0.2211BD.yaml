@@ -1,11 +1,8 @@
 command_id: 7E0.2211BD
 test_cases:
 - expected_values:
-    TIGUAN_EOT_ECM: 0.4
-  response: 7E8056211BD0AAF
-- expected_values:
-    TIGUAN_EOT_ECM: 20.9
-  response: 7E8056211BD0B7C
+    TIGUAN_EOT_ECM: 4.6
+  response: 7E8056211BD0AD9
 - expected_values:
     TIGUAN_EOT_ECM: 33.9
   response: 7E8056211BD0BFE
