@@ -7,6 +7,9 @@ test_cases:
     TIGUAN_PQ35_DIST_EMPTY: 246
   response: 77E0562229400F6
 - expected_values:
+    TIGUAN_PQ35_DIST_EMPTY: 252
+  response: 77E0562229400FC
+- expected_values:
     TIGUAN_PQ35_DIST_EMPTY: 373
   response: '77E056222940175'
 - expected_values:
