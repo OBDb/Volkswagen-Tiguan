@@ -1,8 +1,23 @@
 command_id: 714.77E.222294|din=03
 test_cases:
 - expected_values:
+    TIGUAN_PQ35_DIST_EMPTY: 68
+  response: '77E056222940044'
+- expected_values:
+    TIGUAN_PQ35_DIST_EMPTY: 69
+  response: '77E056222940045'
+- expected_values:
+    TIGUAN_PQ35_DIST_EMPTY: 85
+  response: '77E056222940055'
+- expected_values:
     TIGUAN_PQ35_DIST_EMPTY: 87
   response: '77E056222940057'
+- expected_values:
+    TIGUAN_PQ35_DIST_EMPTY: 89
+  response: '77E056222940059'
+- expected_values:
+    TIGUAN_PQ35_DIST_EMPTY: 93
+  response: 77E05622294005D
 - expected_values:
     TIGUAN_PQ35_DIST_EMPTY: 131
   response: '77E056222940083'

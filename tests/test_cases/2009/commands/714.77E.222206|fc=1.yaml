@@ -4,5 +4,8 @@ test_cases:
     TIGUAN_PQ35_FUEL_LVL: 10
   response: 77E046222060A
 - expected_values:
+    TIGUAN_PQ35_FUEL_LVL: 11
+  response: 77E046222060B
+- expected_values:
     TIGUAN_PQ35_FUEL_LVL: 12
   response: 77E046222060C
