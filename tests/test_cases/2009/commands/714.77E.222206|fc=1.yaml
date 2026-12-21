@@ -1,0 +1,8 @@
+command_id: 714.77E.222206|fc=1
+test_cases:
+- expected_values:
+    TIGUAN_PQ35_FUEL_LVL: 10
+  response: 77E046222060A
+- expected_values:
+    TIGUAN_PQ35_FUEL_LVL: 12
+  response: 77E046222060C
