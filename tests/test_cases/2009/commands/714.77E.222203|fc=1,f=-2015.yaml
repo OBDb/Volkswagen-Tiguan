@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     TIGUAN_PQ35_ODO: 269810
   response: '77E056222036965'
+- expected_values:
+    TIGUAN_PQ35_ODO: 269830
+  response: '77E056222036967'

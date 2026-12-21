@@ -1,8 +1,8 @@
 command_id: 714.77E.222294|din=03
 test_cases:
 - expected_values:
-    TIGUAN_PQ35_DIST_EMPTY: 62
-  response: 77E05622294003E
+    TIGUAN_PQ35_DIST_EMPTY: 47
+  response: 77E05622294002F
 - expected_values:
     TIGUAN_PQ35_DIST_EMPTY: 132
   response: '77E056222940084'
