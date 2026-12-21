@@ -1,20 +1,8 @@
 command_id: 714.77E.22202F|fc=1
 test_cases:
 - expected_values:
-    TIGUAN_PQ35_OIL_T: 3
-  response: 77E0462202F3D
+    TIGUAN_PQ35_OIL_T: -58
+  response: 77E0462202F00
 - expected_values:
-    TIGUAN_PQ35_OIL_T: 63
-  response: 77E0462202F79
-- expected_values:
-    TIGUAN_PQ35_OIL_T: 65
-  response: 77E0462202F7B
-- expected_values:
-    TIGUAN_PQ35_OIL_T: 69
-  response: 77E0462202F7F
-- expected_values:
-    TIGUAN_PQ35_OIL_T: 76
-  response: 77E0462202F86
-- expected_values:
-    TIGUAN_PQ35_OIL_T: 79
-  response: 77E0462202F89
+    TIGUAN_PQ35_OIL_T: 85
+  response: 77E0462202F8F
