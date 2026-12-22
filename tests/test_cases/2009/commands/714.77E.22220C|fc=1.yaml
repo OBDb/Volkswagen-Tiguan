@@ -4,6 +4,9 @@ test_cases:
     TIGUAN_OUTSIDE_T: 5
   response: 77E0462220C6E
 - expected_values:
+    TIGUAN_OUTSIDE_T: 5.5
+  response: 77E0462220C6F
+- expected_values:
     TIGUAN_OUTSIDE_T: 6
   response: 77E0462220C70
 - expected_values:
