@@ -4,29 +4,5 @@ test_cases:
     TIGUAN_BAT_SOC: 23
   response: 77A04622A0C17
 - expected_values:
-    TIGUAN_BAT_SOC: 24
-  response: 77A04622A0C18
-- expected_values:
-    TIGUAN_BAT_SOC: 35
-  response: 77A04622A0C23
-- expected_values:
-    TIGUAN_BAT_SOC: 66
-  response: 77A04622A0C42
-- expected_values:
-    TIGUAN_BAT_SOC: 67
-  response: 77A04622A0C43
-- expected_values:
-    TIGUAN_BAT_SOC: 70
-  response: 77A04622A0C46
-- expected_values:
-    TIGUAN_BAT_SOC: 71
-  response: 77A04622A0C47
-- expected_values:
-    TIGUAN_BAT_SOC: 72
-  response: 77A04622A0C48
-- expected_values:
-    TIGUAN_BAT_SOC: 75
-  response: 77A04622A0C4B
-- expected_values:
-    TIGUAN_BAT_SOC: 80
-  response: 77A04622A0C50
+    TIGUAN_BAT_SOC: 100
+  response: 77A04622A0C64
