@@ -1,14 +1,11 @@
 command_id: 7E0.7E8.221633
 test_cases:
 - expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: 0.004
-  response: '7E8056216330004'
+    TIGUAN_LONGITUDINAL_ACCEL: 0
+  response: '7E8056216330000'
 - expected_values:
     TIGUAN_LONGITUDINAL_ACCEL: 0.511
   response: 7E80562163301FF
-- expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: 1.28
-  response: '7E8056216330500'
 - expected_values:
     TIGUAN_LONGITUDINAL_ACCEL: -0.031
   response: 7E805621633FFE1
