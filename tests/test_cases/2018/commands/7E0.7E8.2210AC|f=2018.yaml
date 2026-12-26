@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2018 Tiguan.
+command_id: 7E0.7E8.2210AC|f=2018
+test_cases:
+- expected_values:
+    TIGUAN_SG_HEAD_T: -460.0
+  response: '7E8056210AC0000'
+- expected_values:
+    TIGUAN_SG_HEAD_T: 170.0
+  response: '7E8056210AC0DAC'

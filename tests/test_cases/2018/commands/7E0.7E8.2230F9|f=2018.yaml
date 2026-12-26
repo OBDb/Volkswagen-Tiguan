@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2018 Tiguan.
+command_id: 7E0.7E8.2230F9|f=2018
+test_cases:
+- expected_values:
+    TIGUAN_SG_EOT: -460.0
+  response: '7E8056230F90000'
+- expected_values:
+    TIGUAN_SG_EOT: 204.38
+  response: '7E8056230F90E6B'
