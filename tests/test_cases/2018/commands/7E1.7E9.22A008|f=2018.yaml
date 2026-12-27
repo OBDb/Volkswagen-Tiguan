@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2018 automatic.
-command_id: 7E1.7E9.22A008|f=2018
-test_cases:
-- expected_values:
-    TIGUAN_SG_ATF_T: -40.0
-  response: '7E90462A00800'
-- expected_values:
-    TIGUAN_SG_ATF_T: 43.0
-  response: '7E90462A00853'

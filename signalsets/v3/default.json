@@ -677,9 +677,9 @@
   "signals": [
     {"id": "TIGUAN_PQ35_CHG_P", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "bars" }, "name": "Boost pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1058"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1058"}, "freq": 1, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_ALT_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Alternator load indication", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_ALT_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Alternator load"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1059"}, "freq": 0.25, "dbgfilter": { "to": 2018, "years": [2021, 2023], "from": 2025 },
   "signals": [
@@ -717,9 +717,9 @@
   "signals": [
     {"id": "TIGUAN_GENERATOR_PERFORMANCE", "path": "Engine", "fmt": { "len": 16, "max": 308822.421, "min": -308831.8464, "mul": 94248, "div": 10000, "sign": true, "unit": "watts" }, "name": "Generator performance"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10AC"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10AC"}, "freq": 5, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_HEAD_T", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Cylinder head temperature", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_CYL_HEAD_T_2", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10BE"}, "freq": 0.25, "dbgfilter": { "to": 2015, "years": [2017, 2018, 2021, 2023], "from": 2025 },
   "signals": [
@@ -1325,9 +1325,9 @@
   "signals": [
     {"id": "TIGUAN_MIN_OIL_LEVEL", "path": "Engine", "fmt": { "len": 16, "max": 262.14, "div": 250, "unit": "millimeters" }, "name": "Minimum oil level for the service interval"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1243"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1243"}, "freq": 5, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_FUEL_T", "path": "Fuel", "fmt": { "len": 8, "max": 289.25, "min": -55, "mul": 27, "div": 20, "add": -55, "unit": "fahrenheit" }, "name": "Fuel temperature", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_FUEL_T_2", "path": "Fuel", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "1272"}, "freq": 5, "dbgfilter": { "to": 2018, "years": [2021, 2023], "from": 2025 },
   "signals": [
@@ -1965,9 +1965,9 @@
   "signals": [
     {"id": "TIGUAN_PQ35_BOOST_P_BEFORE_THROTTLE_CALCULATED_ACT", "path": "Engine", "fmt": { "len": 16, "max": 81917500, "min": -81920000, "mul": 2500, "sign": true, "unit": "unknown" }, "name": "Boost press before throttle: calculated actual value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1899"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1899"}, "freq": 1, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_FUEL_VOL", "path": "Fuel", "fmt": { "len": 16, "max": 172.9155672823, "div": 379, "unit": "gallons" }, "name": "Fuel volume", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_FUEL_VOL", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel volume", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "18BB"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -1977,9 +1977,9 @@
   "signals": [
     {"id": "TIGUAN_PQ35_BRAKE_P", "path": "Control", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Brake pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "18D5"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "18D5"}, "freq": 5, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_AMBIENT_T", "path": "Climate", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Ambient temperature", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_ECM_AAT", "path": "Climate", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Ambient temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "197C"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -2482,25 +2482,25 @@
   "signals": [
     {"id": "TIGUAN_ENG_PROTECTION_TQ", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Engine protection, torque limit"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3090"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3090"}, "freq": 1, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_FAN_1", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Fan 1 level", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_COOL_FAN_1_LEVEL", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 100.01, "unit": "percent" }, "name": "Coolant fan 1 level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30F9"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30F9"}, "freq": 5, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_EOT", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Engine oil temperature", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_ECM_EOT", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3804"}, "freq": 0.25,
   "signals": [
     {"id": "TIGUAN_ACCEL_PEDAL_POS", "path": "Movement", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3860"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3860"}, "freq": 1, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_BARO", "path": "Engine", "fmt": { "len": 16, "max": 37.1303116147, "div": 1765, "unit": "psi" }, "name": "Atmospheric pressure", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_BARO", "path": "Engine", "fmt": { "len": 16, "max": 255.99609375, "div": 256, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "38BB"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "38BB"}, "freq": 5, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_SUMP_T", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Oil sump temperature", "description": "Experimental for the 2018 Tiguan."}
+    {"id": "TIGUAN_OIL_SUMP_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Oil sump temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "392A"}, "freq": 5,
   "signals": [
@@ -3933,9 +3933,9 @@
   "signals": [
     {"id": "TIGUAN_INPUT_SHFT_SPD_2", "path": "Movement", "fmt": { "len": 16, "max": 7000, "min": -32769, "add": -1, "sign": true, "unit": "rpm" }, "name": "Input shaft speed 2"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A008"}, "freq": 30, "filter": { "years": [2018] },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A008"}, "freq": 5, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_SG_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "description": "Experimental for the 2018 automatic."}
+    {"id": "TIGUAN_TCM_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]}
 ]
 }

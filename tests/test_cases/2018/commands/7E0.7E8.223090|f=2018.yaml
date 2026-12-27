@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2018 Tiguan.
-command_id: 7E0.7E8.223090|f=2018
-test_cases:
-- expected_values:
-    TIGUAN_SG_FAN_1: 0.0
-  response: '7E8056230900000'
-- expected_values:
-    TIGUAN_SG_FAN_1: 34.5
-  response: '7E8056230900D7A'

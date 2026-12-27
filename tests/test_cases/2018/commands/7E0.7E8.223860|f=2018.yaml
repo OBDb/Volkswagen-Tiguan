@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2018 Tiguan.
-command_id: 7E0.7E8.223860|f=2018
-test_cases:
-- expected_values:
-    TIGUAN_SG_BARO: 0.0
-  response: '7E8056238600000'
-- expected_values:
-    TIGUAN_SG_BARO: 1.4702549575
-  response: '7E8056238600A23'

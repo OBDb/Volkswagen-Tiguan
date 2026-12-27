@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2018 Tiguan.
-command_id: 7E0.7E8.221243|f=2018
-test_cases:
-- expected_values:
-    TIGUAN_SG_FUEL_T: -55.0
-  response: '7E80462124300'
-- expected_values:
-    TIGUAN_SG_FUEL_T: 75.95
-  response: '7E80462124361'

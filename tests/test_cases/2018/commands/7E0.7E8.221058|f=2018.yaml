@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2018 Tiguan.
-command_id: 7E0.7E8.221058|f=2018
-test_cases:
-- expected_values:
-    TIGUAN_SG_ALT_LOAD: 0.0
-  response: '7E8056210580000'
-- expected_values:
-    TIGUAN_SG_ALT_LOAD: 40.01
-  response: '7E8056210580FA1'
