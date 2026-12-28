@@ -4,11 +4,11 @@ test_cases:
     TIGUAN_LONGITUDINAL_ACCEL: 0.016
   response: '7E8056216330010'
 - expected_values:
+    TIGUAN_LONGITUDINAL_ACCEL: 0.255
+  response: 7E80562163300FF
+- expected_values:
     TIGUAN_LONGITUDINAL_ACCEL: 1.536
   response: '7E8056216330600'
-- expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: -0.258
-  response: 7E805621633FEFE
 - expected_values:
     TIGUAN_LONGITUDINAL_ACCEL: -0.255
   response: 7E805621633FF01
