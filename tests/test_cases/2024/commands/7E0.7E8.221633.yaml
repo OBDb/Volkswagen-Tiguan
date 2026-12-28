@@ -1,23 +1,14 @@
 command_id: 7E0.7E8.221633
 test_cases:
 - expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: 0.017
-  response: '7E8056216330011'
+    TIGUAN_LONGITUDINAL_ACCEL: 0.016
+  response: '7E8056216330010'
 - expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: 0.063
-  response: 7E805621633003F
+    TIGUAN_LONGITUDINAL_ACCEL: 1.536
+  response: '7E8056216330600'
 - expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: 0.226
-  response: 7E80562163300E2
+    TIGUAN_LONGITUDINAL_ACCEL: -0.258
+  response: 7E805621633FEFE
 - expected_values:
     TIGUAN_LONGITUDINAL_ACCEL: -0.255
   response: 7E805621633FF01
-- expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: -0.127
-  response: 7E805621633FF81
-- expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: -0.056
-  response: 7E805621633FFC8
-- expected_values:
-    TIGUAN_LONGITUDINAL_ACCEL: -0.05
-  response: 7E805621633FFCE
