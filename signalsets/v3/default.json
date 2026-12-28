@@ -2496,7 +2496,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3860"}, "freq": 1, "filter": { "from": 2016 },
   "signals": [
-    {"id": "TIGUAN_BARO", "path": "Engine", "fmt": { "len": 16, "max": 255.99609375, "div": 256, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
+    {"id": "TIGUAN_BARO", "path": "Engine", "fmt": { "len": 16, "max": 255.9961, "div": 256, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "38BB"}, "freq": 5, "filter": { "from": 2016 },
   "signals": [
