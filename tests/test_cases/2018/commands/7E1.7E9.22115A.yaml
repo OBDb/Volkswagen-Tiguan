@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22115A
+test_cases:
+- expected_values:
+    TIGUAN_MQB_DQ250_KILOMETERS_DRIVEN_SINCE_LAST_EVENT_ON_K1: 20
+  response: 7E90562115A0200

@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221182
+test_cases:
+- expected_values:
+    TIGUAN_MQB_DQ250_CORRECTION_VALUES_MAIN_P_ADAPT_LOW_P_ON_CLUTCH_2: 0.3
+  response: 7E9056211821E00

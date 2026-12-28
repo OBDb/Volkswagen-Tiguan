@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    TIGUAN_NUM_INJECTIONS: 15226
+  response: 7E80562430E3B7A
+- expected_values:
+    TIGUAN_NUM_INJECTIONS: 17360
+  response: 7E80562430E43D0

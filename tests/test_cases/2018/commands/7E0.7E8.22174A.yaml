@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22174A
+test_cases:
+- expected_values:
+    TIGUAN_EXH_CAM_ADPT_BIAS: 3.0103
+  response: 7E80562174A0089

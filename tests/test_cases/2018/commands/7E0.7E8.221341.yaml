@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221341
+test_cases:
+- expected_values:
+    TIGUAN_PQ35_CAMS_END: 106.6
+  response: '7E8056213410215'

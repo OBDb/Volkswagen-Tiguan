@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221059
+test_cases:
+- expected_values:
+    TIGUAN_ACCEL_PEDAL_TQ_LIM: 0
+  response: '7E8056210590000'

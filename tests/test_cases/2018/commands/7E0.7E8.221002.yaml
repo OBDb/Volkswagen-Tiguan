@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221002
+test_cases:
+- expected_values:
+    TIGUAN_AC_COMP_T: 4.7
+  response: 7E805621002002F
+- expected_values:
+    TIGUAN_AC_COMP_T: 5.7
+  response: '7E8056210020039'

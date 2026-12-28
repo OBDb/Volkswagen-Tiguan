@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211B8
+test_cases:
+- expected_values:
+    TIGUAN_AIR_LEAKAGE: 1.8
+  response: 7E8056211B80012
+- expected_values:
+    TIGUAN_AIR_LEAKAGE: 2
+  response: 7E8056211B80014
+- expected_values:
+    TIGUAN_AIR_LEAKAGE: 2.2
+  response: 7E8056211B80016

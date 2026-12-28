@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215B7
+test_cases:
+- expected_values:
+    TIGUAN_ENG_OIL_SUMP_T: 88.1
+  response: 7E8056215B70BE5
+- expected_values:
+    TIGUAN_ENG_OIL_SUMP_T: 105.38
+  response: 7E8056215B70C45
