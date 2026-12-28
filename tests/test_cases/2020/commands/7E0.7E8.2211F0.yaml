@@ -10,5 +10,8 @@ test_cases:
     TIGUAN_BOOST_P_ACT: 84
   response: 7E8056211F02A00
 - expected_values:
+    TIGUAN_BOOST_P_ACT: 100.70312
+  response: 7E8056211F0325A
+- expected_values:
     TIGUAN_BOOST_P_ACT: 178.28906
   response: 7E8056211F05925

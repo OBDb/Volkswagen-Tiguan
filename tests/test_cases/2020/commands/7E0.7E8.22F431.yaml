@@ -4,5 +4,8 @@ test_cases:
     TIGUAN_CLR_DIST: 318
   response: 7E80562F431013E
 - expected_values:
+    TIGUAN_CLR_DIST: 13844
+  response: 7E80562F4313614
+- expected_values:
     TIGUAN_CLR_DIST: 65535
   response: 7E80562F431FFFF
