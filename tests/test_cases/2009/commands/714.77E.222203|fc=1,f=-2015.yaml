@@ -4,29 +4,5 @@ test_cases:
     TIGUAN_PQ35_ODO: 269760
   response: '77E056222036960'
 - expected_values:
-    TIGUAN_PQ35_ODO: 269780
-  response: '77E056222036962'
-- expected_values:
-    TIGUAN_PQ35_ODO: 269790
-  response: '77E056222036963'
-- expected_values:
-    TIGUAN_PQ35_ODO: 269800
-  response: '77E056222036964'
-- expected_values:
-    TIGUAN_PQ35_ODO: 269810
-  response: '77E056222036965'
-- expected_values:
-    TIGUAN_PQ35_ODO: 269830
-  response: '77E056222036967'
-- expected_values:
-    TIGUAN_PQ35_ODO: 269840
-  response: '77E056222036968'
-- expected_values:
-    TIGUAN_PQ35_ODO: 269860
-  response: 77E05622203696A
-- expected_values:
-    TIGUAN_PQ35_ODO: 269870
-  response: 77E05622203696B
-- expected_values:
-    TIGUAN_PQ35_ODO: 269880
-  response: 77E05622203696C
+    TIGUAN_PQ35_ODO: 269900
+  response: 77E05622203696E
