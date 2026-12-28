@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    TIGUAN_MAP_RAW: 367.57812
+  response: 7E8056211DC1261
+- expected_values:
+    TIGUAN_MAP_RAW: 368.51562
+  response: 7E8056211DC126D

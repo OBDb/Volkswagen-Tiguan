@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221511
+test_cases:
+- expected_values:
+    TIGUAN_ECT_MAX: 63.75
+  response: '7E80462151195'

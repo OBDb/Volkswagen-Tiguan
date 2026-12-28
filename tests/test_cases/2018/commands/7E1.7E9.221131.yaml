@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221131
+test_cases:
+- expected_values:
+    TIGUAN_MQB_DQ250_I_UPPER_P_POINT_CLUTCH_1_FROM_I_TO_P_ADAPT: 1000
+  response: 7E904621131C8

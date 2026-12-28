@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221490
+test_cases:
+- expected_values:
+    TIGUAN_BRAKE_BOOSTER_LOW_P_ACT: 400.00512
+  response: '7E8056214902800'
+- expected_values:
+    TIGUAN_BRAKE_BOOSTER_LOW_P_ACT: 643.99262
+  response: '7E8056214904066'

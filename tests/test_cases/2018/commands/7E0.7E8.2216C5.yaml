@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2216C5
+test_cases:
+- expected_values:
+    TIGUAN_THROTTLE_REGULATOR: 23.75
+  response: 7E8056216C50BE0

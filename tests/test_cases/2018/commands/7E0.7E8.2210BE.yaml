@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210BE
+test_cases:
+- expected_values:
+    TIGUAN_REQ_TQ_AMOUNT: 10.1
+  response: 7E8056210BE0065
+- expected_values:
+    TIGUAN_REQ_TQ_AMOUNT: 12.6
+  response: 7E8056210BE007E

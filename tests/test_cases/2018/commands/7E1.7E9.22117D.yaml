@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22117D
+test_cases:
+- expected_values:
+    TIGUAN_MQB_DQ250_GEAR_SELECTOR_SYNCHRONOUS_POS_G5: 53.56
+  response: 7E90562117DEC14

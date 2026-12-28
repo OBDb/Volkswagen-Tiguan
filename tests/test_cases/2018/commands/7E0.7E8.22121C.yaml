@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22121C
+test_cases:
+- expected_values:
+    TIGUAN_AIR_FILLING: 26.74276
+  response: 7E80562121C0475
+- expected_values:
+    TIGUAN_AIR_FILLING: 27.11777
+  response: 7E80562121C0485
+- expected_values:
+    TIGUAN_AIR_FILLING: 42.04777
+  response: 7E80562121C0702
+- expected_values:
+    TIGUAN_AIR_FILLING: 42.89154
+  response: 7E80562121C0726

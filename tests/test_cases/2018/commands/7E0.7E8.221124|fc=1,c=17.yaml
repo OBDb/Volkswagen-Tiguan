@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221124|fc=1,c=17
+test_cases:
+- expected_values:
+    TIGUAN_CAMSHAFT_VSS: 374.25
+  response: 7E80562112405D9
+- expected_values:
+    TIGUAN_CAMSHAFT_VSS: 476
+  response: '7E8056211240770'

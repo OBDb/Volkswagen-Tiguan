@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22174B
+test_cases:
+- expected_values:
+    TIGUAN_INT_CAM_ADPT_BIAS: -3.91119
+  response: 7E80562174BFF4E
+- expected_values:
+    TIGUAN_INT_CAM_ADPT_BIAS: -3.47173
+  response: 7E80562174BFF62
