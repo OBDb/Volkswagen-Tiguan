@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_VARIABLE_VLV_TIM_INT_1_ON: 54.75459
   response: 7E80562127D4616
+- expected_values:
+    TIGUAN_VARIABLE_VLV_TIM_INT_1_ON: 58.91413
+  response: 7E80562127D4B69

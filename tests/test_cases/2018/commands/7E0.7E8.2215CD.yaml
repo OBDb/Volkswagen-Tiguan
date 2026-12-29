@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TIGUAN_ECT_RADIATOR_OUTLET_V_1: 8.4
   response: 7E8056215CD0AFF
+- expected_values:
+    TIGUAN_ECT_RADIATOR_OUTLET_V_1: 10.9
+  response: 7E8056215CD0B18
