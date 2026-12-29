@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215CD
+test_cases:
+- expected_values:
+    TIGUAN_ECT_RADIATOR_OUTLET_V_1: 8.3
+  response: 7E8056215CD0AFE
+- expected_values:
+    TIGUAN_ECT_RADIATOR_OUTLET_V_1: 8.4
+  response: 7E8056215CD0AFF

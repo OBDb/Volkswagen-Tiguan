@@ -7,6 +7,9 @@ test_cases:
     TIGUAN_EXHAUST_GAS_T_BEFORE_CATALYST: 345.91
   response: '7E8056212826970'
 - expected_values:
+    TIGUAN_EXHAUST_GAS_T_BEFORE_CATALYST: 356.59
+  response: 7E8056212826B86
+- expected_values:
     TIGUAN_EXHAUST_GAS_T_BEFORE_CATALYST: 367.27
   response: 7E8056212826D9C
 - expected_values:

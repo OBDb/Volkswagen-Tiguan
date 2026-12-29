@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F431
 test_cases:
 - expected_values:
+    TIGUAN_CLR_DIST: 15415
+  response: 7E80562F4313C37
+- expected_values:
     TIGUAN_CLR_DIST: 56182
   response: 7E80562F431DB76
 - expected_values:

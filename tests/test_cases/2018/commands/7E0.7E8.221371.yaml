@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221371
+test_cases:
+- expected_values:
+    TIGUAN_CAM_ADJ_EXH_BANK_1_SPEC: -24.864
+  response: 7E805621371F3DC
+- expected_values:
+    TIGUAN_CAM_ADJ_EXH_BANK_1_SPEC: -24.792
+  response: 7E805621371F3E5
+- expected_values:
+    TIGUAN_CAM_ADJ_EXH_BANK_1_SPEC: -24.456
+  response: 7E805621371F40F

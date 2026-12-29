@@ -4,5 +4,8 @@ test_cases:
     TIGUAN_AC_COMP_T: 4.7
   response: 7E805621002002F
 - expected_values:
+    TIGUAN_AC_COMP_T: 5.6
+  response: '7E8056210020038'
+- expected_values:
     TIGUAN_AC_COMP_T: 5.7
   response: '7E8056210020039'

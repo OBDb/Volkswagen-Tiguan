@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22128A
+test_cases:
+- expected_values:
+    TIGUAN_FUEL_T: 11.25
+  response: 7E80462128A4F
+- expected_values:
+    TIGUAN_FUEL_T: 14.25
+  response: 7E80462128A53
+- expected_values:
+    TIGUAN_FUEL_T: 36.75
+  response: 7E80462128A71

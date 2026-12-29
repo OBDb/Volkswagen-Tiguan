@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TIGUAN_ENG_OIL_SUMP_T: 105.38
   response: 7E8056215B70C45
+- expected_values:
+    TIGUAN_ENG_OIL_SUMP_T: 111.32
+  response: 7E8056215B70C66

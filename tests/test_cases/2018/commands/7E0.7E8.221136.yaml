@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221136
+test_cases:
+- expected_values:
+    TIGUAN_HEIGHT_CORR: 1.00158
+  response: 7E805621136401A
+- expected_values:
+    TIGUAN_HEIGHT_CORR: 1.00189
+  response: 7E805621136401F

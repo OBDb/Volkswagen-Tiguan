@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2213F4
+test_cases:
+- expected_values:
+    TIGUAN_IGA_CYL_KNK_2: -1.875
+  response: 7E8056213F47B5B
+- expected_values:
+    TIGUAN_IGA_CYL_KNK_2: -1.125
+  response: 7E8056213F47D6D

@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.2211F0
 test_cases:
 - expected_values:
+    TIGUAN_BOOST_P_ACT: 101.09375
+  response: 7E8056211F0328C
+- expected_values:
+    TIGUAN_BOOST_P_ACT: 101.41406
+  response: 7E8056211F032B5
+- expected_values:
+    TIGUAN_BOOST_P_ACT: 101.74219
+  response: 7E8056211F032DF
+- expected_values:
     TIGUAN_BOOST_P_ACT: 103.58594
   response: 7E8056211F033CB
