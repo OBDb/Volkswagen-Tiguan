@@ -4,5 +4,8 @@ test_cases:
     TIGUAN_HIGH_P_CTRL_ADPT: 0.07
   response: 7E8056211D2008C
 - expected_values:
+    TIGUAN_HIGH_P_CTRL_ADPT: 0.1525
+  response: 7E8056211D20131
+- expected_values:
     TIGUAN_HIGH_P_CTRL_ADPT: 0.161
   response: 7E8056211D20142
