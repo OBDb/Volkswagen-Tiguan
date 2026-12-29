@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22136C
 test_cases:
 - expected_values:
+    TIGUAN_CAM_ADJ_EXH_BANK_1_ACT: -25.6
+  response: 7E80562136CF380
+- expected_values:
     TIGUAN_CAM_ADJ_EXH_BANK_1_ACT: -24.728
   response: 7E80562136CF3ED
 - expected_values:

@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2211DD
 test_cases:
 - expected_values:
+    TIGUAN_INT_MANIFOLD_P_CMD: 379.45312
+  response: 7E8056211DD12F9
+- expected_values:
     TIGUAN_INT_MANIFOLD_P_CMD: 549.60938
   response: 7E8056211DD1B7B

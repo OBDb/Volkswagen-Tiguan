@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221513
+test_cases:
+- expected_values:
+    TIGUAN_ECT_LINEAR: 43.77578
+  response: 7E8056215137A5E
+- expected_values:
+    TIGUAN_ECT_LINEAR: 48.87346
+  response: 7E805621513812A

@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_PQ35_CAMS_END: 106.6
   response: '7E8056213410215'
+- expected_values:
+    TIGUAN_PQ35_CAMS_END: 187.6
+  response: 7E80562134103AA
+- expected_values:
+    TIGUAN_PQ35_CAMS_END: 218.6
+  response: '7E8056213410445'

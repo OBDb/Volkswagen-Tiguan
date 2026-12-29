@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     TIGUAN_AIR_LEAKAGE: 2.2
   response: 7E8056211B80016
+- expected_values:
+    TIGUAN_AIR_LEAKAGE: 2.3
+  response: 7E8056211B80017

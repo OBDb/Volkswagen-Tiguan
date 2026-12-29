@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211BB
+test_cases:
+- expected_values:
+    TIGUAN_OIL_CRIT: 4.4012
+  response: 7E8056211BB2AFB
+- expected_values:
+    TIGUAN_OIL_CRIT: 4.5344
+  response: 7E8056211BB2C48
+- expected_values:
+    TIGUAN_OIL_CRIT: 4.5388
+  response: 7E8056211BB2C53

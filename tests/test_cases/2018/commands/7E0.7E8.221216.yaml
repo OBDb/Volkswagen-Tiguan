@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221216
 test_cases:
 - expected_values:
+    TIGUAN_REL_LOAD: 25.90154
+  response: '7E8056212160451'
+- expected_values:
     TIGUAN_REL_LOAD: 40.92678
   response: 7E80562121606D2

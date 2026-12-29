@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22127B
+test_cases:
+- expected_values:
+    TIGUAN_VARIABLE_VLV_TIM_INT_1: 40.96065
+  response: 7E80562127B346E
+- expected_values:
+    TIGUAN_VARIABLE_VLV_TIM_INT_1: 44.74788
+  response: 7E80562127B3947

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_MISFIRES_C3_ECM: 9714
   response: 7E80562115025F2
+- expected_values:
+    TIGUAN_MISFIRES_C3_ECM: 9715
+  response: 7E80562115025F3
