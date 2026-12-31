@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211DA
+test_cases:
+- expected_values:
+    TIGUAN_INT_MANIFOLD_P: 261.5625
+  response: 7E8056211DA0D14
+- expected_values:
+    TIGUAN_INT_MANIFOLD_P: 304.14062
+  response: 7E8056211DA0F35
+- expected_values:
+    TIGUAN_INT_MANIFOLD_P: 873.75
+  response: 7E8056211DA2BB0
+- expected_values:
+    TIGUAN_INT_MANIFOLD_P: 883.98438
+  response: 7E8056211DA2C33
+- expected_values:
+    TIGUAN_INT_MANIFOLD_P: 943.51562
+  response: 7E8056211DA2F2D
+- expected_values:
+    TIGUAN_INT_MANIFOLD_P: 1000.85938
+  response: 7E8056211DA320B
+- expected_values:
+    TIGUAN_INT_MANIFOLD_P: 1001.17188
+  response: 7E8056211DA320F
+- expected_values:
+    TIGUAN_INT_MANIFOLD_P: 1001.40625
+  response: 7E8056211DA3212

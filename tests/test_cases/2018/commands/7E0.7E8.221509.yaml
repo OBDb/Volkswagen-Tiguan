@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221509
+test_cases:
+- expected_values:
+    TIGUAN_AMBIENT_AIR_P: 998.985
+  response: 7E805621509640F
+- expected_values:
+    TIGUAN_AMBIENT_AIR_P: 999.57
+  response: 7E805621509641E
+- expected_values:
+    TIGUAN_AMBIENT_AIR_P: 999.96
+  response: '7E8056215096428'
+- expected_values:
+    TIGUAN_AMBIENT_AIR_P: 1000.155
+  response: 7E805621509642D

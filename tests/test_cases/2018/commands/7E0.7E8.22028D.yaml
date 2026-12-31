@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22028D
+test_cases:
+- expected_values:
+    TIGUAN_ENG_CTRL_MODULE_T: 15.3
+  response: 7E80562028D0B44
+- expected_values:
+    TIGUAN_ENG_CTRL_MODULE_T: 15.4
+  response: 7E80562028D0B45
+- expected_values:
+    TIGUAN_ENG_CTRL_MODULE_T: 15.5
+  response: 7E80562028D0B46
+- expected_values:
+    TIGUAN_ENG_CTRL_MODULE_T: 15.6
+  response: 7E80562028D0B47
+- expected_values:
+    TIGUAN_ENG_CTRL_MODULE_T: 16
+  response: 7E80562028D0B4B
+- expected_values:
+    TIGUAN_ENG_CTRL_MODULE_T: 16.5
+  response: 7E80562028D0B50

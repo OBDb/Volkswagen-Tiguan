@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2239FD
+test_cases:
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P: 1.41601
+  response: 7E8056239FD0074
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P: 1.44043
+  response: 7E8056239FD0076
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P: 1.97753
+  response: 7E8056239FD00A2

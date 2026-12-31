@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2211EF
+test_cases:
+- expected_values:
+    TIGUAN_P_BEFORE_THROTTLE: 1000.46838
+  response: 7E8056211EF640C
+- expected_values:
+    TIGUAN_P_BEFORE_THROTTLE: 1001.79651
+  response: 7E8056211EF642E
+- expected_values:
+    TIGUAN_P_BEFORE_THROTTLE: 1001.87463
+  response: 7E8056211EF6430
+- expected_values:
+    TIGUAN_P_BEFORE_THROTTLE: 1013.43713
+  response: 7E8056211EF6558
+- expected_values:
+    TIGUAN_P_BEFORE_THROTTLE: 1025.39025
+  response: 7E8056211EF668A
+- expected_values:
+    TIGUAN_P_BEFORE_THROTTLE: 1032.57775
+  response: 7E8056211EF6742
+- expected_values:
+    TIGUAN_P_BEFORE_THROTTLE: 1077.18711
+  response: 7E8056211EF6BB8

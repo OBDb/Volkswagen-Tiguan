@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2239A5
+test_cases:
+- expected_values:
+    TIGUAN_CHG_P_ACTUATOR_ADPT: 3570
+  response: 7E8056239A545BA
+- expected_values:
+    TIGUAN_CHG_P_ACTUATOR_ADPT: 3570.6
+  response: 7E8056239A545BD
+- expected_values:
+    TIGUAN_CHG_P_ACTUATOR_ADPT: 3585.8
+  response: 7E8056239A54609

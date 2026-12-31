@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211DF
+test_cases:
+- expected_values:
+    TIGUAN_POWERTRAIN_OVERALL: 1
+  response: 7E8056211DF0064
+- expected_values:
+    TIGUAN_POWERTRAIN_OVERALL: 3.2
+  response: 7E8056211DF0140
+- expected_values:
+    TIGUAN_POWERTRAIN_OVERALL: 3.9
+  response: 7E8056211DF0186
+- expected_values:
+    TIGUAN_POWERTRAIN_OVERALL: 6.4
+  response: 7E8056211DF0280
+- expected_values:
+    TIGUAN_POWERTRAIN_OVERALL: 7.1
+  response: 7E8056211DF02C6

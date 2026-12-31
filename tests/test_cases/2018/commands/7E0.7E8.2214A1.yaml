@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2214A1
+test_cases:
+- expected_values:
+    TIGUAN_RATED_DRIVE_TQ: 4
+  response: 7E8076214A100000028
+- expected_values:
+    TIGUAN_RATED_DRIVE_TQ: 21
+  response: 7E8076214A1000000D2
+- expected_values:
+    TIGUAN_RATED_DRIVE_TQ: 980
+  response: 7E8076214A100002648
+- expected_values:
+    TIGUAN_RATED_DRIVE_TQ: 1271
+  response: 7E8076214A1000031A6
+- expected_values:
+    TIGUAN_RATED_DRIVE_TQ: -82
+  response: 7E8076214A1FFFFFCCC
+- expected_values:
+    TIGUAN_RATED_DRIVE_TQ: -34
+  response: 7E8076214A1FFFFFEAC

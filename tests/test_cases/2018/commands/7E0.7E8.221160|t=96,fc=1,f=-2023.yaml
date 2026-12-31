@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     TIGUAN_ODO_HD: 103317831
   response: '7E80762116006288147'
+- expected_values:
+    TIGUAN_ODO_HD: 165759389
+  response: 7E80762116009E1499D

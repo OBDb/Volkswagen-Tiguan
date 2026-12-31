@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2215E7
+test_cases:
+- expected_values:
+    TIGUAN_EFFECTIVE_INJ_DUR: 0
+  response: 7E8076215E700000000
+- expected_values:
+    TIGUAN_EFFECTIVE_INJ_DUR: 5.295
+  response: 7E8076215E7000014AF
+- expected_values:
+    TIGUAN_EFFECTIVE_INJ_DUR: 7.788
+  response: 7E8076215E700001E6C
+- expected_values:
+    TIGUAN_EFFECTIVE_INJ_DUR: 9.217
+  response: 7E8076215E700002401
+- expected_values:
+    TIGUAN_EFFECTIVE_INJ_DUR: 29.943
+  response: 7E8076215E7000074F7
+- expected_values:
+    TIGUAN_EFFECTIVE_INJ_DUR: 33.833
+  response: 7E8076215E700008429

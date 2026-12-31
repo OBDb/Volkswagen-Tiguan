@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221137
+test_cases:
+- expected_values:
+    TIGUAN_FUEL_PART_EVAP: 0
+  response: '7E80462113700'
+- expected_values:
+    TIGUAN_FUEL_PART_EVAP: -0.01562
+  response: 7E804621137FE

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.224417
+test_cases:
+- expected_values:
+    TIGUAN_THERMOSTAT_CMD: 27.34368
+  response: 7E80562441708C0
+- expected_values:
+    TIGUAN_THERMOSTAT_CMD: 27.63665
+  response: 7E80562441708D8
+- expected_values:
+    TIGUAN_THERMOSTAT_CMD: 29.1259
+  response: '7E8056244170952'
+- expected_values:
+    TIGUAN_THERMOSTAT_CMD: 30.01701
+  response: 7E805624417099B
+- expected_values:
+    TIGUAN_THERMOSTAT_CMD: 32.99552
+  response: 7E8056244170A8F

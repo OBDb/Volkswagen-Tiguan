@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211AB
+test_cases:
+- expected_values:
+    TIGUAN_INT_MODEL_AIR_MASS: 0
+  response: 7E8056211AB0000
+- expected_values:
+    TIGUAN_INT_MODEL_AIR_MASS: 8.1
+  response: 7E8056211AB0051
+- expected_values:
+    TIGUAN_INT_MODEL_AIR_MASS: 15.6
+  response: 7E8056211AB009C
+- expected_values:
+    TIGUAN_INT_MODEL_AIR_MASS: 52.9
+  response: 7E8056211AB0211
+- expected_values:
+    TIGUAN_INT_MODEL_AIR_MASS: 76.3
+  response: 7E8056211AB02FB
+- expected_values:
+    TIGUAN_INT_MODEL_AIR_MASS: 92.4
+  response: 7E8056211AB039C
