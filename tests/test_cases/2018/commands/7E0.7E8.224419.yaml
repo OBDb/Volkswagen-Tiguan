@@ -4,17 +4,11 @@ test_cases:
     TIGUAN_ENG_T_MANAGEMENT: 5956
   response: '7E8056244191744'
 - expected_values:
-    TIGUAN_ENG_T_MANAGEMENT: 6053
-  response: 7E80562441917A5
+    TIGUAN_ENG_T_MANAGEMENT: 6161
+  response: '7E8056244191811'
 - expected_values:
-    TIGUAN_ENG_T_MANAGEMENT: 6294
-  response: '7E8056244191896'
+    TIGUAN_ENG_T_MANAGEMENT: 6888
+  response: 7E8056244191AE8
 - expected_values:
-    TIGUAN_ENG_T_MANAGEMENT: 6495
-  response: 7E805624419195F
-- expected_values:
-    TIGUAN_ENG_T_MANAGEMENT: 6497
-  response: '7E8056244191961'
-- expected_values:
-    TIGUAN_ENG_T_MANAGEMENT: 6936
-  response: 7E8056244191B18
+    TIGUAN_ENG_T_MANAGEMENT: 9836
+  response: 7E805624419266C

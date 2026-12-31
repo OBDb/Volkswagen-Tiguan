@@ -4,14 +4,23 @@ test_cases:
     TIGUAN_POWERTRAIN_OVERALL: 1
   response: 7E8056211DF0064
 - expected_values:
+    TIGUAN_POWERTRAIN_OVERALL: 2.6
+  response: 7E8056211DF0104
+- expected_values:
     TIGUAN_POWERTRAIN_OVERALL: 3.2
   response: 7E8056211DF0140
 - expected_values:
     TIGUAN_POWERTRAIN_OVERALL: 3.9
   response: 7E8056211DF0186
 - expected_values:
+    TIGUAN_POWERTRAIN_OVERALL: 4.7
+  response: 7E8056211DF01D6
+- expected_values:
     TIGUAN_POWERTRAIN_OVERALL: 6.4
   response: 7E8056211DF0280
 - expected_values:
     TIGUAN_POWERTRAIN_OVERALL: 7.1
   response: 7E8056211DF02C6
+- expected_values:
+    TIGUAN_POWERTRAIN_OVERALL: 31.3
+  response: 7E8056211DF0C3A

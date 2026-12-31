@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.2214F8
 test_cases:
 - expected_values:
+    TIGUAN_AAT_V1: 41.48
+  response: 7E8056214F80AE2
+- expected_values:
     TIGUAN_AAT_V1: 42.38
   response: 7E8056214F80AE7
+- expected_values:
+    TIGUAN_AAT_V1: 43.28
+  response: 7E8056214F80AEC
+- expected_values:
+    TIGUAN_AAT_V1: 44.18
+  response: 7E8056214F80AF1

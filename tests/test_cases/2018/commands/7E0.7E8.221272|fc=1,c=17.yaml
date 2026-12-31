@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221272|fc=1,c=17
 test_cases:
 - expected_values:
+    TIGUAN_REAR_CAT_CONV_T_MAIN_CAT_CONV_MODEL_VALUE: 371.3
+  response: 7E805621272192C
+- expected_values:
     TIGUAN_REAR_CAT_CONV_T_MAIN_CAT_CONV_MODEL_VALUE: 527.1
   response: 7E8056212721F42

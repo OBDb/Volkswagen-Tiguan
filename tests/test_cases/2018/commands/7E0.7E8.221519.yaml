@@ -1,17 +1,11 @@
 command_id: 7E0.7E8.221519
 test_cases:
 - expected_values:
+    TIGUAN_FUEL_CONS_ACT_DRIVE: 0.06
+  response: '7E8056215190006'
+- expected_values:
+    TIGUAN_FUEL_CONS_ACT_DRIVE: 0.38
+  response: '7E8056215190026'
+- expected_values:
     TIGUAN_FUEL_CONS_ACT_DRIVE: 2.65
   response: '7E8056215190109'
-- expected_values:
-    TIGUAN_FUEL_CONS_ACT_DRIVE: 2.67
-  response: 7E805621519010B
-- expected_values:
-    TIGUAN_FUEL_CONS_ACT_DRIVE: 2.7
-  response: 7E805621519010E
-- expected_values:
-    TIGUAN_FUEL_CONS_ACT_DRIVE: 2.74
-  response: '7E8056215190112'
-- expected_values:
-    TIGUAN_FUEL_CONS_ACT_DRIVE: 2.76
-  response: '7E8056215190114'

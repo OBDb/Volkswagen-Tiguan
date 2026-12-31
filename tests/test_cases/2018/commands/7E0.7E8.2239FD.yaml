@@ -1,11 +1,26 @@
 command_id: 7E0.7E8.2239FD
 test_cases:
 - expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P: 0.84228
+  response: 7E8056239FD0045
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P: 0.90332
+  response: 7E8056239FD004A
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P: 1.06201
+  response: 7E8056239FD0057
+- expected_values:
     TIGUAN_BYPASS_VLV_HIGH_P: 1.41601
   response: 7E8056239FD0074
 - expected_values:
     TIGUAN_BYPASS_VLV_HIGH_P: 1.44043
   response: 7E8056239FD0076
 - expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P: 1.89209
+  response: 7E8056239FD009B
+- expected_values:
     TIGUAN_BYPASS_VLV_HIGH_P: 1.97753
   response: 7E8056239FD00A2
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P: 2.45361
+  response: 7E8056239FD00C9

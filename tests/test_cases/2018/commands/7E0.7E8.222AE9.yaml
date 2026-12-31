@@ -1,23 +1,14 @@
 command_id: 7E0.7E8.222AE9
 test_cases:
 - expected_values:
-    TIGUAN_EXH_GAS_T_CALC_AFTER: 314.608
-  response: 7E805622AE961F3
+    TIGUAN_EXH_GAS_T_CALC_AFTER: 135.78424
+  response: 7E805622AE94426
 - expected_values:
-    TIGUAN_EXH_GAS_T_CALC_AFTER: 333.50064
-  response: 7E805622AE96519
-- expected_values:
-    TIGUAN_EXH_GAS_T_CALC_AFTER: 336.71192
-  response: 7E805622AE965A2
-- expected_values:
-    TIGUAN_EXH_GAS_T_CALC_AFTER: 490.92368
-  response: 7E805622AE97F55
+    TIGUAN_EXH_GAS_T_CALC_AFTER: 495.11944
+  response: 7E805622AE98008
 - expected_values:
     TIGUAN_EXH_GAS_T_CALC_AFTER: 518.81728
   response: 7E805622AE983FB
-- expected_values:
-    TIGUAN_EXH_GAS_T_CALC_AFTER: 545.7264
-  response: 7E805622AE98877
 - expected_values:
     TIGUAN_EXH_GAS_T_CALC_AFTER: 572.72928
   response: 7E805622AE98CF7

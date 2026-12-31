@@ -4,5 +4,8 @@ test_cases:
     TIGUAN_TORQUE_CONVERTER_TORQUE_LOSS: 0
   response: '7E90462705300'
 - expected_values:
+    TIGUAN_TORQUE_CONVERTER_TORQUE_LOSS: 3
+  response: '7E90462705303'
+- expected_values:
     TIGUAN_TORQUE_CONVERTER_TORQUE_LOSS: 12
   response: 7E9046270530C

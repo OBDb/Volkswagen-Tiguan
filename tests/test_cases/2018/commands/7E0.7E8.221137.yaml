@@ -4,5 +4,11 @@ test_cases:
     TIGUAN_FUEL_PART_EVAP: 0
   response: '7E80462113700'
 - expected_values:
+    TIGUAN_FUEL_PART_EVAP: -0.04686
+  response: 7E804621137FA
+- expected_values:
     TIGUAN_FUEL_PART_EVAP: -0.01562
   response: 7E804621137FE
+- expected_values:
+    TIGUAN_FUEL_PART_EVAP: -0.00781
+  response: 7E804621137FF

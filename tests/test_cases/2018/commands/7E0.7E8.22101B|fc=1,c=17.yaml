@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_GENERATOR_TORQUE_REQUEST: 0
   response: 7E80562101B0000
+- expected_values:
+    TIGUAN_GENERATOR_TORQUE_REQUEST: 1.8
+  response: 7E80562101B0012
+- expected_values:
+    TIGUAN_GENERATOR_TORQUE_REQUEST: 2.7
+  response: 7E80562101B001B

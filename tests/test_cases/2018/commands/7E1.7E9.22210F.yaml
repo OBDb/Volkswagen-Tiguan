@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_TCM_I_GEAR: 1
   response: 7E90462210F03
+- expected_values:
+    TIGUAN_MQB_TCM_I_GEAR: 4
+  response: 7E90462210F06

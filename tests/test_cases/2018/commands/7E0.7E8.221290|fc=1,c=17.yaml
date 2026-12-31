@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 785.3821
   response: 7E805621290B06D
+- expected_values:
+    TIGUAN_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 785.42898
+  response: 7E805621290B06F
