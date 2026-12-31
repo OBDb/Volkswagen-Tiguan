@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.224418
 test_cases:
 - expected_values:
-    TIGUAN_THERMOSTAT_ACT: 27.44134
-  response: 7E80562441808C8
+    TIGUAN_THERMOSTAT_ACT: 24.43841
+  response: 7E80562441807D2
 - expected_values:
     TIGUAN_THERMOSTAT_ACT: 27.57561
   response: 7E80562441808D3
@@ -10,5 +10,5 @@ test_cases:
     TIGUAN_THERMOSTAT_ACT: 28.2592
   response: 7E805624418090B
 - expected_values:
-    TIGUAN_THERMOSTAT_ACT: 47.82703
-  response: 7E8056244180F4E
+    TIGUAN_THERMOSTAT_ACT: 47.80261
+  response: 7E8056244180F4C

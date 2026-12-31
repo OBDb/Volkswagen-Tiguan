@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221509
 test_cases:
 - expected_values:
-    TIGUAN_AMBIENT_AIR_P: 997.035
-  response: 7E80562150963DD
+    TIGUAN_AMBIENT_AIR_P: 989.274
+  response: '7E8056215096316'
 - expected_values:
     TIGUAN_AMBIENT_AIR_P: 998.01
   response: 7E80562150963F6

@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.221063
 test_cases:
 - expected_values:
+    TIGUAN_ENG_OUTLET_ECT_CALC: 75
+  response: 7E8056210630D99
+- expected_values:
+    TIGUAN_ENG_OUTLET_ECT_CALC: 82.1
+  response: 7E8056210630DE0
+- expected_values:
     TIGUAN_ENG_OUTLET_ECT_CALC: 85.4
   response: 7E8056210630E01
-- expected_values:
-    TIGUAN_ENG_OUTLET_ECT_CALC: 98
-  response: 7E8056210630E7F

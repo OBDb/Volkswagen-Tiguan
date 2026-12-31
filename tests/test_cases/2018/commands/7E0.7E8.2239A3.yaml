@@ -10,5 +10,8 @@ test_cases:
     TIGUAN_CHG_P_ACTUATOR_SPEC: 75.77
   response: 7E8056239A31D99
 - expected_values:
+    TIGUAN_CHG_P_ACTUATOR_SPEC: 79.15
+  response: 7E8056239A31EEB
+- expected_values:
     TIGUAN_CHG_P_ACTUATOR_SPEC: 122.88
   response: 7E8056239A33000

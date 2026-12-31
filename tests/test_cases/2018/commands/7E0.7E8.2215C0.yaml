@@ -4,8 +4,8 @@ test_cases:
     TIGUAN_IAT_RAW: 11.6
   response: 7E8056215C00B1F
 - expected_values:
-    TIGUAN_IAT_RAW: 31.6
-  response: 7E8056215C00BE7
+    TIGUAN_IAT_RAW: 33.2
+  response: 7E8056215C00BF7
 - expected_values:
-    TIGUAN_IAT_RAW: 36.9
-  response: 7E8056215C00C1C
+    TIGUAN_IAT_RAW: 35.5
+  response: 7E8056215C00C0E

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TIGUAN_INT_MODEL_AIR_MASS: 153.5
   response: 7E8056211AB05FF
+- expected_values:
+    TIGUAN_INT_MODEL_AIR_MASS: 167.4
+  response: 7E8056211AB068A

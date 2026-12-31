@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.22180A
 test_cases:
 - expected_values:
-    TIGUAN_FUEL_RATE_DIFF_INJ: 2.27731
-  response: 7E80562180A0247
+    TIGUAN_FUEL_RATE_DIFF_INJ: 2.13279
+  response: 7E80562180A0222
 - expected_values:
-    TIGUAN_FUEL_RATE_DIFF_INJ: 2.97652
-  response: 7E80562180A02FA
+    TIGUAN_FUEL_RATE_DIFF_INJ: 2.98434
+  response: 7E80562180A02FC
 - expected_values:
     TIGUAN_FUEL_RATE_DIFF_INJ: 3.01559
   response: 7E80562180A0304

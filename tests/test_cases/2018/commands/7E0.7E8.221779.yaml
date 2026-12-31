@@ -7,8 +7,26 @@ test_cases:
     TIGUAN_LONG_TERM_FUEL_TRIM: 0.987
   response: 7E8056217797E56
 - expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM: 1.0011
+  response: '7E8056217798024'
+- expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM: 1.00134
+  response: 7E805621779802C
+- expected_values:
     TIGUAN_LONG_TERM_FUEL_TRIM: 1.01099
   response: '7E8056217798168'
+- expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM: 1.01682
+  response: '7E8056217798227'
+- expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM: 1.01834
+  response: '7E8056217798259'
+- expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM: 1.01907
+  response: '7E8056217798271'
+- expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM: 1.01996
+  response: 7E805621779828E
 - expected_values:
     TIGUAN_LONG_TERM_FUEL_TRIM: 1.02145
   response: 7E80562177982BF

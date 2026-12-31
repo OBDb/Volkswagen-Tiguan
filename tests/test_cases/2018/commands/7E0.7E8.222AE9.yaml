@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.222AE9
 test_cases:
 - expected_values:
-    TIGUAN_EXH_GAS_T_CALC_AFTER: 135.78424
-  response: 7E805622AE94426
+    TIGUAN_EXH_GAS_T_CALC_AFTER: 115.67272
+  response: 7E805622AE940CC
 - expected_values:
     TIGUAN_EXH_GAS_T_CALC_AFTER: 495.11944
   response: 7E805622AE98008
@@ -10,5 +10,5 @@ test_cases:
     TIGUAN_EXH_GAS_T_CALC_AFTER: 518.81728
   response: 7E805622AE983FB
 - expected_values:
-    TIGUAN_EXH_GAS_T_CALC_AFTER: 572.72928
-  response: 7E805622AE98CF7
+    TIGUAN_EXH_GAS_T_CALC_AFTER: 656.03504
+  response: 7E805622AE99AD9

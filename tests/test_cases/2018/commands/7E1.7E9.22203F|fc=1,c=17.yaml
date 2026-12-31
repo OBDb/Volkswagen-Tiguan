@@ -4,6 +4,9 @@ test_cases:
     TIGUAN_TORQUE_LIMITATION: 200
   response: 7E90562203F00C8
 - expected_values:
+    TIGUAN_TORQUE_LIMITATION: 266
+  response: 7E90562203F010A
+- expected_values:
     TIGUAN_TORQUE_LIMITATION: 279
   response: 7E90562203F0117
 - expected_values:
