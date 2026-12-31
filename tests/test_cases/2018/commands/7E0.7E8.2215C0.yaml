@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2215C0
+test_cases:
+- expected_values:
+    TIGUAN_IAT_RAW: 11.6
+  response: 7E8056215C00B1F
+- expected_values:
+    TIGUAN_IAT_RAW: 13.4
+  response: 7E8056215C00B31
+- expected_values:
+    TIGUAN_IAT_RAW: 14.3
+  response: 7E8056215C00B3A
+- expected_values:
+    TIGUAN_IAT_RAW: 15
+  response: 7E8056215C00B41
+- expected_values:
+    TIGUAN_IAT_RAW: 16.4
+  response: 7E8056215C00B4F
+- expected_values:
+    TIGUAN_IAT_RAW: 17.9
+  response: 7E8056215C00B5E
+- expected_values:
+    TIGUAN_IAT_RAW: 18.6
+  response: 7E8056215C00B65
+- expected_values:
+    TIGUAN_IAT_RAW: 19.3
+  response: 7E8056215C00B6C

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22120F|fc=1,c=17
+test_cases:
+- expected_values:
+    TIGUAN_KNOCK_SNS_C3_V_MS: 0.00681
+  response: 7E80762120F000022D8

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221175
+test_cases:
+- expected_values:
+    TIGUAN_INTEGRATED_MASS_AIR: 0
+  response: '7E8056211750000'
+- expected_values:
+    TIGUAN_INTEGRATED_MASS_AIR: 132.26832
+  response: '7E8056211750174'
+- expected_values:
+    TIGUAN_INTEGRATED_MASS_AIR: 470.40588
+  response: 7E805621175052B
+- expected_values:
+    TIGUAN_INTEGRATED_MASS_AIR: 472.18368
+  response: '7E8056211750530'
+- expected_values:
+    TIGUAN_INTEGRATED_MASS_AIR: 916.27812
+  response: 7E8056211750A11
+- expected_values:
+    TIGUAN_INTEGRATED_MASS_AIR: 1153.7922
+  response: 7E8056211750CAD

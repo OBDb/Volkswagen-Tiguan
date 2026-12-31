@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.224419
+test_cases:
+- expected_values:
+    TIGUAN_ENG_T_MANAGEMENT: 5956
+  response: '7E8056244191744'
+- expected_values:
+    TIGUAN_ENG_T_MANAGEMENT: 6053
+  response: 7E80562441917A5
+- expected_values:
+    TIGUAN_ENG_T_MANAGEMENT: 6294
+  response: '7E8056244191896'
+- expected_values:
+    TIGUAN_ENG_T_MANAGEMENT: 6495
+  response: 7E805624419195F
+- expected_values:
+    TIGUAN_ENG_T_MANAGEMENT: 6497
+  response: '7E8056244191961'
+- expected_values:
+    TIGUAN_ENG_T_MANAGEMENT: 6936
+  response: 7E8056244191B18

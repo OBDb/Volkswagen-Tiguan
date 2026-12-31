@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222131
+test_cases:
+- expected_values:
+    TIGUAN_TORQUE_CONVERTER_SLIP_TCM: 0
+  response: '7E9056221310000'
+- expected_values:
+    TIGUAN_TORQUE_CONVERTER_SLIP_TCM: 493
+  response: 7E90562213101ED

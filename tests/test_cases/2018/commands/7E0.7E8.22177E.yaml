@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22177E
+test_cases:
+- expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM_IDLE: 0.1875
+  response: 7E80562177E0004
+- expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM_IDLE: -0.09375
+  response: 7E80562177EFFFE
+- expected_values:
+    TIGUAN_LONG_TERM_FUEL_TRIM_IDLE: -0.04688
+  response: 7E80562177EFFFF

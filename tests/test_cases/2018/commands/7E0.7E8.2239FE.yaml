@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2239FE
+test_cases:
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P_TURBINE: -1.97753
+  response: 7E8056239FEFF5E
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P_TURBINE: -1.44043
+  response: 7E8056239FEFF8A
+- expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P_TURBINE: -1.41601
+  response: 7E8056239FEFF8C

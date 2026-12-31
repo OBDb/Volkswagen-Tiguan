@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221421
+test_cases:
+- expected_values:
+    TIGUAN_EXH_T_BEFORE_CAT: 585
+  response: '7E8056214212185'
+- expected_values:
+    TIGUAN_EXH_T_BEFORE_CAT: 596.2
+  response: 7E80562142121F5
+- expected_values:
+    TIGUAN_EXH_T_BEFORE_CAT: 598.5
+  response: 7E805621421220C
+- expected_values:
+    TIGUAN_EXH_T_BEFORE_CAT: 600.8
+  response: '7E8056214212223'
+- expected_values:
+    TIGUAN_EXH_T_BEFORE_CAT: 606
+  response: '7E8056214212257'
+- expected_values:
+    TIGUAN_EXH_T_BEFORE_CAT: 615.5
+  response: 7E80562142122B6
+- expected_values:
+    TIGUAN_EXH_T_BEFORE_CAT: 625.2
+  response: '7E8056214212317'
+- expected_values:
+    TIGUAN_EXH_T_BEFORE_CAT: 646.6
+  response: 7E80562142123ED

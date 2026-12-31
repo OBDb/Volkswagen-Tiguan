@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.227064
+test_cases:
+- expected_values:
+    TIGUAN_MQB_TCM_ENG_TORQUE: 4
+  response: '7E9056270640004'
+- expected_values:
+    TIGUAN_MQB_TCM_ENG_TORQUE: 106
+  response: 7E905627064006A
