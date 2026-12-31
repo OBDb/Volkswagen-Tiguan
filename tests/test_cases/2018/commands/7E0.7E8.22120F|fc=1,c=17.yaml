@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_KNOCK_SNS_C3_V_MS: 0.00681
   response: 7E80762120F000022D8
+- expected_values:
+    TIGUAN_KNOCK_SNS_C3_V_MS: 0.02334
+  response: 7E80762120F00007782

@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_GENERATOR_LOAD_SIG: 0
   response: 7E80562101C0000
+- expected_values:
+    TIGUAN_GENERATOR_LOAD_SIG: 19.32
+  response: 7E80562101C078C
+- expected_values:
+    TIGUAN_GENERATOR_LOAD_SIG: 32.21
+  response: 7E80562101C0C95

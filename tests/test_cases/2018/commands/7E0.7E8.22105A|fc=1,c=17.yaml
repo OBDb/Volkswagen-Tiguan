@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TIGUAN_BATTERY_V: 12160
   response: 7E80562105A0260
+- expected_values:
+    TIGUAN_BATTERY_V: 13240
+  response: 7E80562105A0296
+- expected_values:
+    TIGUAN_BATTERY_V: 14640
+  response: 7E80562105A02DC

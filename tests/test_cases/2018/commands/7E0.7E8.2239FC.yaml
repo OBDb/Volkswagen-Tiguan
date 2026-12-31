@@ -4,14 +4,8 @@ test_cases:
     TIGUAN_BYPASS_VLV_HIGH_P_ACT: 10.72998
   response: 7E8056239FC036F
 - expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P_ACT: 90.57617
+  response: 7E8056239FC1CFC
+- expected_values:
     TIGUAN_BYPASS_VLV_HIGH_P_ACT: 97.14355
   response: 7E8056239FC1F16
-- expected_values:
-    TIGUAN_BYPASS_VLV_HIGH_P_ACT: 98.20557
-  response: 7E8056239FC1F6D
-- expected_values:
-    TIGUAN_BYPASS_VLV_HIGH_P_ACT: 99.12109
-  response: 7E8056239FC1FB8
-- expected_values:
-    TIGUAN_BYPASS_VLV_HIGH_P_ACT: 99.18213
-  response: 7E8056239FC1FBD

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_MANUAL_ENG_STARTS: 12733
   response: 7E80562299831BD
+- expected_values:
+    TIGUAN_MANUAL_ENG_STARTS: 12735
+  response: 7E80562299831BF

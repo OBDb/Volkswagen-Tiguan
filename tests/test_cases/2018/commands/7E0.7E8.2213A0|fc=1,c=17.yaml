@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TIGUAN_COOLANT_T_MODELED_VALUE: 3099
   response: 7E8056213A00C1B
+- expected_values:
+    TIGUAN_COOLANT_T_MODELED_VALUE: 3298
+  response: 7E8056213A00CE2

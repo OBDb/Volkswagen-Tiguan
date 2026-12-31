@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 31.75
   response: 7E905622103007F
+- expected_values:
+    TIGUAN_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 288.75
+  response: '7E9056221030483'

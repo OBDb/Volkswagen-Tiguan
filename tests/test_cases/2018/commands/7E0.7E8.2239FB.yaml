@@ -7,5 +7,8 @@ test_cases:
     TIGUAN_BYPASS_VLV_HIGH_P_TGT: 34.04541
   response: 7E8056239FB0AE5
 - expected_values:
+    TIGUAN_BYPASS_VLV_HIGH_P_TGT: 90.78369
+  response: 7E8056239FB1D0D
+- expected_values:
     TIGUAN_BYPASS_VLV_HIGH_P_TGT: 99.98779
   response: 7E8056239FB1FFF
