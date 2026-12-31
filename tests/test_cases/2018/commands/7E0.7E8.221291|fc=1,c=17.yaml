@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221291|fc=1,c=17
 test_cases:
 - expected_values:
+    TIGUAN_COOLANT_T_AT_ENGINE_START: 76.4
+  response: 7E8056212910DA7
+- expected_values:
     TIGUAN_COOLANT_T_AT_ENGINE_START: 78
   response: 7E8056212910DB7
 - expected_values:

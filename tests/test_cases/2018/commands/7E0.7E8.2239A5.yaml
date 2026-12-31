@@ -1,26 +1,14 @@
 command_id: 7E0.7E8.2239A5
 test_cases:
 - expected_values:
-    TIGUAN_CHG_P_ACTUATOR_ADPT: 3553.8
-  response: 7E8056239A54569
+    TIGUAN_CHG_P_ACTUATOR_ADPT: 3531.8
+  response: 7E8056239A544FB
 - expected_values:
-    TIGUAN_CHG_P_ACTUATOR_ADPT: 3555.4
-  response: 7E8056239A54571
-- expected_values:
-    TIGUAN_CHG_P_ACTUATOR_ADPT: 3560
-  response: 7E8056239A54588
-- expected_values:
-    TIGUAN_CHG_P_ACTUATOR_ADPT: 3570
-  response: 7E8056239A545BA
-- expected_values:
-    TIGUAN_CHG_P_ACTUATOR_ADPT: 3570.6
-  response: 7E8056239A545BD
+    TIGUAN_CHG_P_ACTUATOR_ADPT: 3533
+  response: 7E8056239A54501
 - expected_values:
     TIGUAN_CHG_P_ACTUATOR_ADPT: 3583.2
   response: 7E8056239A545FC
 - expected_values:
     TIGUAN_CHG_P_ACTUATOR_ADPT: 3585.8
   response: 7E8056239A54609
-- expected_values:
-    TIGUAN_CHG_P_ACTUATOR_ADPT: 3599
-  response: 7E8056239A5464B

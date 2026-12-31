@@ -4,5 +4,8 @@ test_cases:
     TIGUAN_KNOCK_SNS_C1_V_MS: 0.00849
   response: 7E80762120E00002B76
 - expected_values:
+    TIGUAN_KNOCK_SNS_C1_V_MS: 0.01607
+  response: 7E80762120E00005248
+- expected_values:
     TIGUAN_KNOCK_SNS_C1_V_MS: 0.02314
   response: 7E80762120E0000767C

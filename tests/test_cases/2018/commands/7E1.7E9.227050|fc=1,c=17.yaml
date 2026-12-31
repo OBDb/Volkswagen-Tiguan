@@ -1,6 +1,9 @@
 command_id: 7E1.7E9.227050|fc=1,c=17
 test_cases:
 - expected_values:
+    TIGUAN_SELECTED_GEAR: 131
+  response: '7E90462705085'
+- expected_values:
     TIGUAN_SELECTED_GEAR: 134
   response: '7E90462705088'
 - expected_values:

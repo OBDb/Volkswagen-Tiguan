@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221421
 test_cases:
 - expected_values:
-    TIGUAN_EXH_T_BEFORE_CAT: 503.2
-  response: 7E8056214211E53
+    TIGUAN_EXH_T_BEFORE_CAT: 156
+  response: 7E80562142110C3
 - expected_values:
     TIGUAN_EXH_T_BEFORE_CAT: 596.2
   response: 7E80562142121F5
@@ -10,5 +10,5 @@ test_cases:
     TIGUAN_EXH_T_BEFORE_CAT: 598.5
   response: 7E805621421220C
 - expected_values:
-    TIGUAN_EXH_T_BEFORE_CAT: 625.2
-  response: '7E8056214212317'
+    TIGUAN_EXH_T_BEFORE_CAT: 771.1
+  response: 7E80562142128CA

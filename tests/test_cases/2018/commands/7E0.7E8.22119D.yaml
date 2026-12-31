@@ -10,6 +10,12 @@ test_cases:
     TIGUAN_INLET_FLAPS_ACT: 0.34791
   response: 7E80562119D00E4
 - expected_values:
+    TIGUAN_INLET_FLAPS_ACT: 0.52491
+  response: 7E80562119D0158
+- expected_values:
+    TIGUAN_INLET_FLAPS_ACT: 90.44327
+  response: 7E80562119DE788
+- expected_values:
     TIGUAN_INLET_FLAPS_ACT: 99.99542
   response: 7E80562119DFFFC
 - expected_values:

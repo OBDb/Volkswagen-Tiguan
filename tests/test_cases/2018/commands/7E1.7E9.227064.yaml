@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     TIGUAN_MQB_TCM_ENG_TORQUE: 65516
   response: 7E905627064FFEC
+- expected_values:
+    TIGUAN_MQB_TCM_ENG_TORQUE: 65517
+  response: 7E905627064FFED

@@ -7,6 +7,15 @@ test_cases:
     TIGUAN_BAT_SOC: 76
   response: 77A04622A0C4C
 - expected_values:
+    TIGUAN_BAT_SOC: 79
+  response: 77A04622A0C4F
+- expected_values:
+    TIGUAN_BAT_SOC: 80
+  response: 77A04622A0C50
+- expected_values:
+    TIGUAN_BAT_SOC: 81
+  response: 77A04622A0C51
+- expected_values:
     TIGUAN_BAT_SOC: 82
   response: 77A04622A0C52
 - expected_values:

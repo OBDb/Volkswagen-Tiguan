@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221290|fc=1,c=17
 test_cases:
 - expected_values:
+    TIGUAN_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 783.06184
+  response: 7E805621290B00A
+- expected_values:
     TIGUAN_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 785.3821
   response: 7E805621290B06D
 - expected_values:

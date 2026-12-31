@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TIGUAN_INTAKE_AIR_T_IN_INTAKE_MANIFOLD: 27.75
   response: 7E80462149E65
+- expected_values:
+    TIGUAN_INTAKE_AIR_T_IN_INTAKE_MANIFOLD: 36.75
+  response: 7E80462149E71
